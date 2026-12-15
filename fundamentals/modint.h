@@ -1,6 +1,13 @@
 /*
-* Modular Arithmetic
-* Complexity: O(1) or O(log n) for most opertaions
+* Modular Integer (Mint)
+*
+* Usage:
+*   mint x = 5, y = 3;          // MOD = 998244353
+*   x + y, x - y, x * y, x / y, -x, ++x, x == y
+*   x.pow(k), x.inv(), cin >> x, cout << x
+*   Other modulus: Mint<1000000007>
+* Complexity: + - * O(1); / and inv() O(log MOD); pow(k) O(log k)
+* Notes: inv() uses Fermat's little theorem, so MOD must be prime.
 * Verified: -
 */
 

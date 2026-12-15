@@ -1,6 +1,11 @@
 /*
-* Prefix Sum in 1D
+* Prefix Sums in 1D
+*
+* Usage:
+*   Needs a (vector<ll>, 0-based) and n in scope.
+*   Sum of a[l..r] = pref[r+1] - pref[l]
 * Complexity: O(n) build, O(1) query
+* Requires: ll
 * Verified: -
 */
 

@@ -1,6 +1,14 @@
 /*
-* Difference Arrays in 1D
-* Complexity: O(n) build, O(1) query
+* Difference Array in 1D
+*
+* Many range-add updates on an array, then rebuild it once.
+*
+* Usage:
+*   Needs a (vector<ll>, 0-based) and n in scope.
+*   Add v to a[l..r]:  diff[l] += v;  diff[r+1] -= v;
+*   After all updates, the rebuild loop writes the final array into newa.
+* Complexity: O(n) build, O(1) per update, O(n) rebuild
+* Requires: ll
 * Verified: -
 */
 

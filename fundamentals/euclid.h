@@ -1,6 +1,13 @@
 /*
-* Solves ax+by=gcd(a,b)
-* Complexity: O(log(min(a,b))
+* Extended Euclidean Algorithm
+*
+* Solves a*x + b*y = gcd(a, b).
+*
+* Usage:
+*   auto [g, x, y] = euclid(a, b);
+*   Inverse of a mod m (only when g == 1):  (x % m + m) % m
+* Complexity: O(log(min(a, b)))
+* Requires: ll
 * Verified: -
 */
 

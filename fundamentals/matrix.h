@@ -1,6 +1,13 @@
 /*
-* Matrices
-* Complexity: O(n) build, O(1) query
+* Matrix Multiplication and Power (mod MOD)
+*
+* Usage:
+*   Needs globals n and MOD; matrices are (n+1) x (n+1).
+*   mul(a, b)    -> a * b
+*   mdpow(a, p)  -> a^p   (p = 0 gives the identity)
+*   Typical uses: linear recurrences, counting walks of length p.
+* Complexity: mul O(n^3), mdpow O(n^3 log p)
+* Requires: ll
 * Verified: -
 */
 
