@@ -2,7 +2,7 @@
 
 **Goal:** at least as comprehensive as the reference libraries below combined, but readable and tested.
 **Priorities:** **P0** core, done first; **P1** strong, regularly needed at high rating; **P2** specialist or niche.
-Tick an item (`[x]`) only when it meets the definition of done in [conventions.md](conventions.md#7-when-a-component-is-done). The `legacy/` folder holds the old snippets; delete each one when its replacement lands.
+Tick an item (`[x]`) only when it meets the definition of done in [conventions.md](conventions.md#7-when-a-component-is-done).
 
 **References** (the tags after each item say which have it, as a pointer for reading their approach):
 
@@ -26,10 +26,10 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - **Geometry** is templated on the coordinate type (`long long` exact, or `long double`), with a shared epsilon convention documented in `geometry/point.h`.
 
 ## misc
-- [ ] P0 `binary-search`: integer and real "first true", documented for both directions. Refs: S (legacy/binary-search.h)
-- [ ] P0 `ternary-search`: integer unimodal search and golden-section search on reals. Refs: K
-- [ ] P0 `coordinate-compression`: compress, rank lookup, recovery. Refs: — (legacy/coordinate-compression.h)
-- [ ] P0 `custom-hash`: splitmix64 hash for `unordered_map` / `gp_hash_table` (anti-hack). Refs: K B S. LC: associative_array
+- [x] P0 `binary-search`: integer and real "first true", documented for both directions. Refs: S
+- [x] P0 `ternary-search`: integer unimodal search and golden-section search on reals. Refs: K
+- [x] P0 `coordinate-compression`: compress, rank lookup, recovery. Refs: —
+- [x] P0 `custom-hash`: splitmix64 hash for `unordered_map` / `gp_hash_table` (anti-hack). Refs: K B S. LC: associative_array
 - [ ] P1 `interval-map`: map of disjoint intervals → value, assign/split (ODT). Refs: K D S
 - [ ] P1 `interval-cover`: minimum intervals covering a range. Refs: K
 - [ ] P1 `bit-tricks`: subset/superset iteration, Gosper's next combination, Gray code. Refs: S
@@ -55,19 +55,21 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `game-theory`: Sprague–Grundy helpers, green and blue-red Hackenbush, matching game on a graph, alpha-beta template. Refs: S
 
 ## ds: data structures
-- [ ] P0 `prefix-sums`: 1D and 2D (submatrix sums). Refs: K S. LC: static_range_sum (legacy/prefix-sums-1d.h)
-- [ ] P0 `difference-array`: 1D and 2D range add, then rebuild. Refs: — (legacy/difference-array-1d.h)
-- [ ] P0 `dsu`: union-find with sizes. Refs: K L S. LC: unionfind
-- [ ] P0 `dsu-rollback`: union by size with undo. Refs: K S. LC: persistent_unionfind
-- [ ] P0 `weighted-dsu`: potentials (differences) between elements, generic group. Refs: S. LC: unionfind_with_potential, unionfind_with_potential_non_commutative_group
-- [ ] P0 `fenwick-tree`: point add, prefix/range sum, lower_bound on prefix sums. Refs: K L S. LC: point_add_range_sum
-- [ ] P0 `fenwick-range`: range add + range sum. Refs: S
-- [ ] P0 `fenwick-2d`: 2D BIT, an offline-compressed version, and a range-add range-sum version. Refs: K S. LC: point_add_rectangle_sum, rectangle_sum
-- [ ] P0 `monoids`: shared monoid / monoid-action structs for the segment trees. Refs: L
-- [ ] P0 `segtree`: generic monoid segment tree (iterative), max_right/min_left. Refs: K L S. LC: point_set_range_composite
-- [ ] P0 `lazy-segtree`: generic lazy propagation, max_right/min_left. Refs: K D L S. LC: range_affine_range_sum, range_affine_point_get
-- [ ] P0 `sparse-table`: idempotent static RMQ in O(1). Refs: K L S. LC: staticrmq
-- [ ] P0 `monotone-queue`: sliding window min/max; queue and deque of a monoid. Refs: S. LC: queue_operate_all_composite, deque_operate_all_composite
+- [x] P0 `prefix-sums`: 1D and 2D (submatrix sums). Refs: K S. LC: static_range_sum
+- [x] P0 `difference-array`: 1D and 2D range add, then rebuild. Refs: —
+- [x] P0 `dsu`: union-find with sizes. Refs: K L S. LC: unionfind
+- [x] P0 `dsu-rollback`: union by size with undo. Refs: K S. LC: persistent_unionfind
+- [x] P0 `weighted-dsu`: potentials (differences) between elements, generic group. Refs: S. LC: unionfind_with_potential, unionfind_with_potential_non_commutative_group
+- [x] P0 `fenwick-tree`: point add, prefix/range sum, lower_bound on prefix sums. Refs: K L S. LC: point_add_range_sum
+- [x] P0 `fenwick-range`: range add + range sum. Refs: S
+- [x] P0 `fenwick-2d`: dense 2D BIT, plus a rectangle-add rectangle-sum version. Refs: K S
+- [x] P0 `fenwick-2d-offline`: 2D BIT on reserved points with compressed coordinates. Refs: K. LC: point_add_rectangle_sum, rectangle_sum
+- [x] P0 `monoids`: shared monoid / monoid-action structs for the segment trees. Refs: L
+- [x] P0 `segtree`: generic monoid segment tree (iterative), max_right/min_left. Refs: K L S. LC: point_set_range_composite
+- [x] P0 `lazy-segtree`: generic lazy propagation, max_right/min_left. Refs: K D L S. LC: range_affine_range_sum, range_affine_point_get
+- [x] P0 `sparse-table`: idempotent static RMQ in O(1). Refs: K L S. LC: staticrmq
+- [x] P0 `monotone-queue`: sliding window min/max (monotone deque). Refs: S
+- [x] P0 `fold-deque`: queue/deque of monoid elements with O(1) fold (two stacks). Refs: S. LC: queue_operate_all_composite, deque_operate_all_composite
 - [ ] P1 `disjoint-sparse-table`: static associative range queries in O(1). Refs: S
 - [ ] P1 `segtree-beats`: chmin/chmax/add with sum. Refs: D B S. LC: range_chmin_chmax_add_range_sum
 - [ ] P1 `persistent-segtree`: versions, k-th smallest in a range. Refs: D S. LC: range_kth_smallest
@@ -209,9 +211,9 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 
 ## math: modular arithmetic, combinatorics, linear algebra, numerical
 - [x] P0 `modint`: compile-time modulus. Refs: K B L S
-- [ ] P0 `dynamic-modint`: runtime modulus (Barrett reduction). Refs: K B L
-- [ ] P0 `combinatorics`: factorials, inverse factorials, nCr, nPr, multinomial, Catalan, inverse table. Refs: K D L S. LC: binomial_coefficient_prime_mod, factorial
-- [ ] P0 `matrix`: struct with ×, power, identity; generic over the scalar. Refs: K L S. LC: matrix_product, pow_of_matrix (legacy/matrix.h)
+- [x] P0 `dynamic-modint`: runtime modulus (Barrett reduction). Refs: K B L
+- [x] P0 `combinatorics`: factorials, inverse factorials, nCr, nPr, multinomial, Catalan, inverse table. Refs: K D L S. LC: binomial_coefficient_prime_mod, factorial
+- [x] P0 `matrix`: struct with ×, power, identity; generic over the scalar. Refs: K L S. LC: matrix_product, pow_of_matrix
 - [ ] P1 `montgomery-modint`: fast 32/64-bit modint for an odd modulus. Refs: B L
 - [ ] P1 `gauss-mod`: solve, rank, inverse, determinant over a prime field. Refs: K D B S. LC: system_of_linear_equations, matrix_det, inverse_matrix, matrix_rank
 - [ ] P1 `gauss-double`: solve with partial pivoting, rank, inverse, determinant. Refs: K B S
@@ -244,13 +246,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `bounded-solutions-count`: solutions of Σxᵢ = n with upper bounds (inclusion–exclusion). Refs: S
 
 ## number-theory
-- [ ] P0 `extended-gcd`: ext-gcd, modular inverse for any modulus, linear congruences. Refs: K B S (legacy/euclid.h)
-- [ ] P0 `crt`: general CRT for non-coprime moduli, overflow-safe. Refs: K B S
+- [x] P0 `extended-gcd`: ext-gcd, modular inverse for any modulus, linear congruences. Refs: K B S
+- [x] P0 `crt`: general CRT for non-coprime moduli, overflow-safe. Refs: K B S
 - [ ] P0 `sieve`: linear sieve with smallest prime factor, φ, μ, and a generic multiplicative function; fast factorization. Refs: K D S. LC: enumerate_primes
 - [ ] P0 `mod-mul-64`: 64-bit modular mul and pow. Refs: K B
 - [ ] P0 `miller-rabin`: deterministic for 64-bit. Refs: K S. LC: primality_test
 - [ ] P0 `pollard-rho`: 64-bit factorization, divisor enumeration. Refs: K B S. LC: factorize
-- [ ] P0 `floor-div`: correct floor/ceil division for negatives, and quotient-block enumeration of ⌊n/i⌋. Refs: D. LC: enumerate_quotients
+- [x] P0 `floor-div`: correct floor/ceil division for negatives, and quotient-block enumeration of ⌊n/i⌋. Refs: D. LC: enumerate_quotients
 - [ ] P1 `lucas`: nCr mod a small prime; generalized nCr mod any m (exLucas). Refs: D S. LC: binomial_coefficient
 - [ ] P1 `segmented-sieve`: primes in [L, R]; fast sieve up to about 1e9. Refs: K S
 - [ ] P1 `floor-sum`: Σ⌊(a·i+b)/m⌋; generalized (Σ i^k ⌊…⌋^l) variant. Refs: K B L S. LC: sum_of_floor_of_linear

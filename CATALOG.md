@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-20 files, 20 tested.
+26 files, 26 tested.
 
 ## misc
 
@@ -39,4 +39,15 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
-| [modint](lib/math/modint.h) | Modular Integer (compile-time modulus) | + - * O(1); inv() and / O(log MOD); pow(k) O(log k). | ✅ | [fold-deque.deque_operate_all_composite.lc.cpp](tests/ds/fold-deque.deque_operate_all_composite.lc.cpp), [fold-deque.queue_operate_all_composite.lc.cpp](tests/ds/fold-deque.queue_operate_all_composite.lc.cpp), [lazy-segtree.range_affine_point_get.lc.cpp](tests/ds/lazy-segtree.range_affine_point_get.lc.cpp), [lazy-segtree.range_affine_range_sum.lc.cpp](tests/ds/lazy-segtree.range_affine_range_sum.lc.cpp), [lazy-segtree.stress.cpp](tests/ds/lazy-segtree.stress.cpp), [segtree.point_set_range_composite.lc.cpp](tests/ds/segtree.point_set_range_composite.lc.cpp), [segtree.stress.cpp](tests/ds/segtree.stress.cpp), [weighted-dsu.unionfind_with_potential.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential.lc.cpp), [weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp), [modint.stress.cpp](tests/math/modint.stress.cpp) |
+| [combinatorics](lib/math/combinatorics.h) | Combinatorics (factorials and binomials mod p) | O(1) per query after O(n) growth (amortized doubling). | ✅ | [combinatorics.binomial_coefficient_prime_mod.lc.cpp](tests/math/combinatorics.binomial_coefficient_prime_mod.lc.cpp), [combinatorics.stress.cpp](tests/math/combinatorics.stress.cpp) |
+| [dynamic-modint](lib/math/dynamic-modint.h) | Modular Integer (runtime modulus, Barrett reduction) | + - * O(1); inv() and / O(log mod); pow(k) O(log k). | ✅ | [combinatorics.binomial_coefficient_prime_mod.lc.cpp](tests/math/combinatorics.binomial_coefficient_prime_mod.lc.cpp), [combinatorics.stress.cpp](tests/math/combinatorics.stress.cpp), [dynamic-modint.stress.cpp](tests/math/dynamic-modint.stress.cpp) |
+| [matrix](lib/math/matrix.h) | Matrix (generic scalar) | product O(nmk), pow O(n^3 log k), sum O(nm). | ✅ | [matrix.matrix_product.lc.cpp](tests/math/matrix.matrix_product.lc.cpp), [matrix.pow_of_matrix.lc.cpp](tests/math/matrix.pow_of_matrix.lc.cpp), [matrix.stress.cpp](tests/math/matrix.stress.cpp) |
+| [modint](lib/math/modint.h) | Modular Integer (compile-time modulus) | + - * O(1); inv() and / O(log MOD); pow(k) O(log k). | ✅ | [fold-deque.deque_operate_all_composite.lc.cpp](tests/ds/fold-deque.deque_operate_all_composite.lc.cpp), [fold-deque.queue_operate_all_composite.lc.cpp](tests/ds/fold-deque.queue_operate_all_composite.lc.cpp), [lazy-segtree.range_affine_point_get.lc.cpp](tests/ds/lazy-segtree.range_affine_point_get.lc.cpp), [lazy-segtree.range_affine_range_sum.lc.cpp](tests/ds/lazy-segtree.range_affine_range_sum.lc.cpp), [lazy-segtree.stress.cpp](tests/ds/lazy-segtree.stress.cpp), [segtree.point_set_range_composite.lc.cpp](tests/ds/segtree.point_set_range_composite.lc.cpp), [segtree.stress.cpp](tests/ds/segtree.stress.cpp), [weighted-dsu.unionfind_with_potential.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential.lc.cpp), [weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp), [combinatorics.stress.cpp](tests/math/combinatorics.stress.cpp), [matrix.matrix_product.lc.cpp](tests/math/matrix.matrix_product.lc.cpp), [matrix.pow_of_matrix.lc.cpp](tests/math/matrix.pow_of_matrix.lc.cpp), [matrix.stress.cpp](tests/math/matrix.stress.cpp), [modint.stress.cpp](tests/math/modint.stress.cpp) |
+
+## number-theory
+
+| File | Title | Complexity | Status | Tests |
+|---|---|---|---|---|
+| [crt](lib/number-theory/crt.h) | Chinese Remainder Theorem (general moduli) | O(k log max m) for k congruences. | 🧪 | [crt.stress.cpp](tests/number-theory/crt.stress.cpp) |
+| [extended-gcd](lib/number-theory/extended-gcd.h) | Extended Euclid, Modular Inverse, Linear Congruences | O(log min(\|a\|, \|b\|)). | 🧪 | [extended-gcd.stress.cpp](tests/number-theory/extended-gcd.stress.cpp) |
+| [floor-div](lib/number-theory/floor-div.h) | Floor / Ceil Division and Quotient Blocks | O(1) per division; quotient_blocks O(sqrt n) time and size. | ✅ | [floor-div.enumerate_quotients.lc.cpp](tests/number-theory/floor-div.enumerate_quotients.lc.cpp), [floor-div.stress.cpp](tests/number-theory/floor-div.stress.cpp) |

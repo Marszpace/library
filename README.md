@@ -63,7 +63,6 @@ tests/<category>/*.lc.cpp     Library Checker solutions (judged offline on offic
 tests/test-utils.h            random generators and CHECK macros for stress tests
 tools/                        test runner, Library Checker driver, lint, catalog, concat
 docs/                         conventions, testing guide, roadmap
-legacy/                       old snippets awaiting rewrite (not part of the library)
 ```
 
 ## Testing

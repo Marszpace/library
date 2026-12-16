@@ -137,8 +137,9 @@ inline void pass() { fprintf(stderr, "ok (SEED=%llu)\n", seed()); }
 
 #define CHECK_EQ(a, b)                                                                \
     do {                                                                              \
-        auto&& check_a_ = (a);                                                        \
-        auto&& check_b_ = (b);                                                        \
+        /* copies: binding a reference to e.g. (temporary)[i] would dangle */         \
+        const auto check_a_ = (a);                                                    \
+        const auto check_b_ = (b);                                                    \
         if (!(check_a_ == check_b_))                                                  \
             test::fail(__FILE__, __LINE__,                                            \
                        string(#a " == " #b "\n  left:  ") + test::show(check_a_) +    \

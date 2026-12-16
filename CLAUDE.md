@@ -20,7 +20,7 @@ Contest-ready C++20 CP library (Codeforces/AtCoder, around red level), KACTL-lik
 2. Write `tests/<category>/<name>.stress.cpp`, which compares against a brute force using `tests/test-utils.h` and covers edge cases (n = 0/1, extremes, duplicates).
 3. If a Library Checker problem fits (see the ids in `docs/roadmap.md`), write `tests/<category>/<name>.<problem>.lc.cpp` whose first line is `// problem: https://judge.yosupo.jp/problem/<problem>`.
 4. Run `python3 tools/lint.py`, `python3 tools/run_tests.py <name>` and `python3 tools/gen_catalog.py`. All must pass.
-5. Tick the item in `docs/roadmap.md`, and delete the matching `legacy/` file if there is one.
+5. Tick the item in `docs/roadmap.md`.
 
 ## Commands
 ```
