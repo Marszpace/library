@@ -9,8 +9,9 @@
 
 Test kinds:
   header  every lib file, on g++ and clang++, -Werror, concatenated with its deps
-          (no -I), once after a bare prelude (bits/stdc++.h + using namespace std)
-          and once after tests/user-prelude.h; plus all lib files in one TU.
+          (no -I) between the contest template's prelude (bits/stdc++.h +
+          using namespace std) and its solve()/main() skeleton; plus all lib
+          files together in one TU.
   stress  tests/**/<name>.stress.cpp: built with sanitizers, must exit 0.
   lc      tests/**/<name>.<problem>.lc.cpp: built -O2, judged on Library Checker data.
 """
@@ -35,8 +36,9 @@ from concat import concat
 
 BIN = CACHE / "bin"
 SRC = CACHE / "src"
-BARE_PRELUDE = "#include <bits/stdc++.h>\nusing namespace std;\n"
-USER_PRELUDE = TESTS / "user-prelude.h"
+# A pasted lib file ends up between these two parts of the contest template.
+PRELUDE = "#include <bits/stdc++.h>\nusing namespace std;\n\n"
+SKELETON = "\nvoid solve() {}\n\nint main() {\n    solve();\n    return 0;\n}\n"
 
 
 @dataclass
@@ -76,14 +78,12 @@ def build(src: Path, flags: list[str], compiler: str = "g++") -> tuple[Path | No
     return out, res.stderr
 
 
-def syntax_check(code: str, tag: str, compiler: str, include_tests: bool) -> tuple[bool, str]:
+def syntax_check(code: str, tag: str, compiler: str) -> tuple[bool, str]:
     """Compile a source string with -fsyntax-only -Werror and no -I lib."""
     SRC.mkdir(parents=True, exist_ok=True)
     path = SRC / f"{tag}.{compiler}.cpp"
     path.write_text(code)
     flags = [f"-std={CONFIG['std']}", *CONFIG["warnings"], "-Werror", "-fsyntax-only"]
-    if include_tests:
-        flags.append(f"-I{TESTS}")
     res = subprocess.run([compiler, *flags, str(path)], capture_output=True, text=True)
     return res.returncode == 0, f"$ {compiler} {' '.join(flags)} {rel(path)}\n{res.stderr}"
 
@@ -93,24 +93,20 @@ def syntax_check(code: str, tag: str, compiler: str, include_tests: bool) -> tup
 
 def header_jobs(files: list[Path], with_all: bool):
     """Yield callables, one per header-check compile."""
-    user = f'#include "{USER_PRELUDE.name}"\n'
     for comp in compilers():
         for f in files:
-            code = concat([f])
             name = f.relative_to(LIB).as_posix()
-            tag = name.replace("/", "__")
-            yield lambda c=comp, code=code, name=name, tag=tag: _header(
-                f"{name} [{c}, bare]", BARE_PRELUDE + code, f"{tag}.bare", c, False)
-            yield lambda c=comp, code=code, name=name, tag=tag: _header(
-                f"{name} [{c}, user-prelude]", user + code, f"{tag}.user", c, True)
+            code = PRELUDE + concat([f]) + SKELETON
+            yield lambda c=comp, code=code, name=name: _header(
+                f"{name} [{c}]", code, name.replace("/", "__"), c)
         if with_all:
-            yield lambda c=comp: _header(
-                f"<all lib files in one TU> [{c}]", user + concat(lib_files()), "ALL", c, True)
+            code = PRELUDE + concat(lib_files()) + SKELETON
+            yield lambda c=comp, code=code: _header(f"<all lib files in one TU> [{c}]", code, "ALL", c)
 
 
-def _header(name: str, code: str, tag: str, compiler: str, include_tests: bool) -> Result:
+def _header(name: str, code: str, tag: str, compiler: str) -> Result:
     t = time.perf_counter()
-    ok, log = syntax_check(code, tag, compiler, include_tests)
+    ok, log = syntax_check(code, tag, compiler)
     return Result("header", name, ok, time.perf_counter() - t, log)
 
 

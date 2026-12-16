@@ -16,7 +16,9 @@ Each file in `lib/` is a self-contained `struct` or set of functions. A solution
 using namespace std;
 ```
 
-followed by the file's code. Nothing else is assumed (not even `ll`). Any shorthand a file uses, it defines itself, in a way that won't clash with a typical template (see [conventions §3](docs/conventions.md#3-shorthands-aliases-and-macros)).
+followed by the file's code (above `solve()`). Nothing else is assumed (not even `ll`). Any shorthand a file uses, it defines itself (see [conventions §3](docs/conventions.md#3-shorthands-aliases-and-macros)).
+
+The library covers data structures and algorithms only. Contest boilerplate (fast IO, debug macros, the template itself) lives in the editor, not here.
 
 The header of each file tells you how to use it:
 
@@ -59,7 +61,6 @@ lib/<category>/<name>.h       the library (misc, ds, graph, tree, math, number-t
 tests/<category>/*.stress.cpp randomized tests vs brute force (sanitizers on)
 tests/<category>/*.lc.cpp     Library Checker solutions (judged offline on official data)
 tests/test-utils.h            random generators and CHECK macros for stress tests
-tests/user-prelude.h          stand-in for your contest template (catches name clashes)
 tools/                        test runner, Library Checker driver, lint, catalog, concat
 docs/                         conventions, testing guide, roadmap
 legacy/                       old snippets awaiting rewrite (not part of the library)
@@ -80,5 +81,3 @@ python3 tools/gen_catalog.py
 ```
 
 These run, in order: the static checks (header format, unique names, include graph, guarded macros); the header check, stress tests and Library Checker tests; and the regeneration of `CATALOG.md`. See [docs/testing.md](docs/testing.md) for filters, seed replay, and how to write tests. CI runs all of this on every push.
-
-**Personalize the clash check:** replace the body of `tests/user-prelude.h` with the top of your own contest template, so that every lib file is compiled against it.

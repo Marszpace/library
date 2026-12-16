@@ -9,6 +9,8 @@ Contest-ready C++20 CP library (Codeforces/AtCoder, around red level), KACTL-lik
 - Every lib file starts with the `/** Title / Description / Usage / Complexity [/ Notes / Source] */` header. Usage must show real call syntax.
 - 0-based indices, half-open `[l, r)`. `PascalCase` types, `snake_case` functions and variables.
 - The user inserts files with their own editor tooling. Do not build editor or nvim integration.
+- Scope is data structures and algorithms only. No contest boilerplate (fast IO, debug macros, templates): the user keeps those in their editor.
+- The user's template is just `bits/stdc++.h`, `using namespace std;`, then `void solve()` and `int main()`. Lib code is pasted above `solve()`, so never define global `solve` or `main`.
 
 ## Adding a component (definition of done)
 1. Write `lib/<category>/<name>.h` with a complete header.

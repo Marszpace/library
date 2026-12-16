@@ -8,7 +8,6 @@ Tick an item (`[x]`) only when it meets the definition of done in [conventions.m
 The `legacy/` folder holds the old snippets. Delete each one when its replacement lands.
 
 ## misc
-- [ ] P0 `fast-io`: fast reader/writer for ints, strings and `__int128` (LC: many_aplusb, many_aplusb_128bit)
 - [ ] P0 `binary-search`: integer and real "first true" search, documented for both monotonic directions (legacy/binary-search.h)
 - [ ] P0 `coordinate-compression`: compress, rank lookup, and recovery of the original values (legacy/coordinate-compression.h)
 - [ ] P0 `custom-hash`: splitmix64 hash for `unordered_map` / `gp_hash_table` (anti-hack)

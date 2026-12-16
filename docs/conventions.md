@@ -18,7 +18,9 @@ Only this, which every solution starts with:
 using namespace std;
 ```
 
-Nothing else is assumed from the user's template. **Every shorthand a file uses is defined in that file or in a file it includes.**
+Nothing else is assumed. The contest template adds only `solve()` and `main()` after the pasted code, so lib files must not define global names `solve` or `main`. **Every shorthand a file uses is defined in that file or in a file it includes.**
+
+Scope: data structures and algorithms only. Contest boilerplate (fast IO, debug printing, the template) is kept in the editor and does not belong in `lib/`.
 
 ## 3. Shorthands: aliases and macros
 
@@ -35,7 +37,6 @@ Shorthands are welcome when they make code easier to read. Defining them safely:
   #endif
   ```
   `lint.py` rejects any `#define NAME` that is not inside `#ifndef NAME`. Prefer functions, lambdas and `constexpr` over macros where they read equally well.
-- Known clash: if a template uses `#define ll long long`, then a lib file's `using ll = long long;` becomes `using long long = long long;` and fails. `tests/user-prelude.h` should mirror the real template so the header check catches this kind of clash.
 
 ## 4. Dependencies (the contract with the inserter)
 

@@ -4,7 +4,7 @@ Every lib file is checked in three ways:
 
 | Kind | What it proves | File |
 |---|---|---|
-| **header** | The file compiles alone, warning-free (`-Werror`), on g++ **and** clang++, once concatenated with its dependencies, after either a bare prelude or the user's template. All lib files also compile together in one TU. | automatic, no file needed |
+| **header** | The file compiles alone, warning-free (`-Werror`), on g++ **and** clang++, once concatenated with its dependencies and placed where it would be pasted: after `#include <bits/stdc++.h>` / `using namespace std;` and before the template's `solve()` / `main()`. All lib files also compile together in one TU. | automatic, no file needed |
 | **stress** | Results match a brute force on many random and edge-case inputs, under AddressSanitizer, UBSan and `_GLIBCXX_DEBUG`. | `tests/<category>/<name>.stress.cpp` |
 | **lc** | The code is correct **and fast** on the official Library Checker data. | `tests/<category>/<name>.<problem>.lc.cpp` |
 
