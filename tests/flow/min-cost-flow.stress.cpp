@@ -106,11 +106,13 @@ void test_b_flow() {
 void test_b_flow_certificate() {
     for (long long it = 0; it < test::iters(1000); it++) {
         int n = test::rand_int(1, 10), m = test::rand_int(0, 30);
-        ll big = it % 2 ? 5 : (ll)1e9;
+        // Big case: |flow| <= 2e9 and |cost| <= 1e8, so the total cost (<= 30 * 2e17) fits in ll.
+        ll big = it % 2 ? 5 : (ll)1e9, big_cost = it % 2 ? 5 : (ll)1e8;
         vector<BFlowEdge<ll, ll>> es;
         for (int i = 0; i < m; i++) {
             ll lo = test::rand_int(-big, big), hi = lo + test::rand_int(0LL, big);
-            es.push_back({test::rand_int(0, n - 1), test::rand_int(0, n - 1), lo, hi, test::rand_int(-big, big)});
+            ll c = test::rand_int(-big_cost, big_cost);
+            es.push_back({test::rand_int(0, n - 1), test::rand_int(0, n - 1), lo, hi, c});
         }
         // supplies from a random feasible flow (sometimes perturbed to be infeasible)
         vector<ll> b(n, 0);

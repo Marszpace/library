@@ -17,9 +17,9 @@
  *   plus O(nm) when there are negative costs. min_cost_b_flow: O(m^2 log n log U) for
  *   U = max capacity / supply (polynomial), plus O(nm) for the duals.
  * Notes: MinCostFlow needs a residual graph without negative cycles, also when edges are
- *   added between flow calls. Cost must hold flow * path cost: use __int128 for big instances (no numeric_limits
- *   is needed for Cost). Duals satisfy cost[e] + p[from] - p[to] >= 0 if flow < upper and
- *   <= 0 if flow > lower.
+ *   added between flow calls. Cost must hold flow * path cost and the total cost: use
+ *   __int128 for big instances (no numeric_limits is needed for Cost). Duals satisfy
+ *   cost[e] + p[from] - p[to] >= 0 if flow < upper and <= 0 if flow > lower.
  */
 #pragma once
 
