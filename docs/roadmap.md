@@ -248,13 +248,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 ## number-theory
 - [x] P0 `extended-gcd`: ext-gcd, modular inverse for any modulus, linear congruences. Refs: K B S
 - [x] P0 `crt`: general CRT for non-coprime moduli, overflow-safe. Refs: K B S
-- [ ] P0 `sieve`: linear sieve with smallest prime factor, φ, μ, and a generic multiplicative function; fast factorization. Refs: K D S. LC: enumerate_primes
-- [ ] P0 `mod-mul-64`: 64-bit modular mul and pow. Refs: K B
-- [ ] P0 `miller-rabin`: deterministic for 64-bit. Refs: K S. LC: primality_test
-- [ ] P0 `pollard-rho`: 64-bit factorization, divisor enumeration. Refs: K B S. LC: factorize
+- [x] P0 `sieve`: linear sieve with smallest prime factor, φ, μ, and a generic multiplicative function; fast factorization. Refs: K D S
+- [x] P0 `mod-mul-64`: 64-bit modular mul and pow. Refs: K B
+- [x] P0 `miller-rabin`: deterministic for 64-bit. Refs: K S. LC: primality_test
+- [x] P0 `pollard-rho`: 64-bit factorization, divisor enumeration. Refs: K B S. LC: factorize
 - [x] P0 `floor-div`: correct floor/ceil division for negatives, and quotient-block enumeration of ⌊n/i⌋. Refs: D. LC: enumerate_quotients
 - [ ] P1 `lucas`: nCr mod a small prime; generalized nCr mod any m (exLucas). Refs: D S. LC: binomial_coefficient
-- [ ] P1 `segmented-sieve`: primes in [L, R]; fast sieve up to about 1e9. Refs: K S
+- [x] P1 `segmented-sieve`: primes in [L, R]; fast sieve up to about 1e9. Refs: K S. LC: enumerate_primes
 - [ ] P1 `floor-sum`: Σ⌊(a·i+b)/m⌋; generalized (Σ i^k ⌊…⌋^l) variant. Refs: K B L S. LC: sum_of_floor_of_linear
 - [ ] P1 `min-of-mod-linear`: min of (a·i+b) mod m, and the smallest x with l ≤ a·x mod p ≤ r. Refs: S. LC: min_of_mod_of_linear
 - [ ] P1 `discrete-log`: BSGS, non-coprime cases included. Refs: K B S. LC: discrete_logarithm_mod
@@ -287,8 +287,8 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `quadratic-field`: arithmetic in Z[√d] ("phi field"), prime number system notes. Refs: S
 
 ## poly: convolution and power series
-- [ ] P0 `ntt`: NTT convolution for NTT-friendly primes. Refs: K B L S. LC: convolution_mod
-- [ ] P0 `convolution-any-mod`: 3-prime NTT + CRT (and the 2^64 variant). Refs: K S. LC: convolution_mod_1000000007, convolution_mod_2_64
+- [x] P0 `ntt`: NTT convolution for NTT-friendly primes. Refs: K B L S. LC: convolution_mod
+- [x] P0 `convolution-any-mod`: 3-prime NTT + CRT (and the 2^64 variant). Refs: K S. LC: convolution_mod_1000000007, convolution_mod_2_64
 - [ ] P1 `fft`: complex FFT for doubles and integers, cyclic convolution. Refs: K B L S
 - [ ] P1 `fps`: inv, log, exp, pow, sqrt, division/mod. Refs: D B L. LC: inv_of_formal_power_series, log_of_formal_power_series, exp_of_formal_power_series, pow_of_formal_power_series, sqrt_of_formal_power_series, division_of_polynomials
 - [ ] P1 `bostan-mori`: k-th coefficient of P/Q, linear recurrences. Refs: K D B S. LC: kth_term_of_linearly_recurrent_sequence, consecutive_terms_of_linear_recurrent_sequence
@@ -308,11 +308,11 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `elementary-symmetric`: Σ over k-subsets of products of indices (the "x²+1 trick"). Refs: S
 
 ## string
-- [ ] P0 `prefix-function`: KMP, matching, prefix automaton. Refs: K B L S
-- [ ] P0 `z-function`. Refs: K B L S. LC: zalgorithm
-- [ ] P0 `manacher`. Refs: K B L S. LC: enumerate_palindromes
-- [ ] P0 `rolling-hash`: mod 2^61−1 with a random base, substring hash, LCP by binary search. Refs: K B S
-- [ ] P0 `suffix-array`: SA + LCP (Kasai), LCP queries via sparse table. Refs: K B L S. LC: suffixarray, number_of_substrings, longest_common_substring
+- [x] P0 `prefix-function`: KMP, matching, prefix automaton. Refs: K B L S
+- [x] P0 `z-function`. Refs: K B L S. LC: zalgorithm
+- [x] P0 `manacher`. Refs: K B L S. LC: enumerate_palindromes
+- [x] P0 `rolling-hash`: mod 2^61−1 with a random base, substring hash, LCP by binary search. Refs: K B S
+- [x] P0 `suffix-array`: SA + LCP (Kasai), LCP queries via sparse table. Refs: K B L S. LC: suffixarray, number_of_substrings, longest_common_substring
 - [ ] P1 `aho-corasick`: automaton with output links. Refs: K B S
 - [ ] P1 `suffix-automaton`: with occurrence counts and distinct substrings. Refs: D B L S
 - [ ] P1 `eertree`: palindromic tree. Refs: D S. LC: eertree
