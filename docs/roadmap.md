@@ -129,11 +129,11 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `biconnected-components`: BCCs and the block-cut tree. Refs: K D S. LC: biconnected_components
 - [x] P0 `mst`: Kruskal, and Prim for dense graphs. Refs: S. LC: minimum_spanning_tree
 - [x] P0 `undirected-cycle`: find any cycle in an undirected graph. Refs: S. LC: cycle_detection_undirected
-- [ ] P1 `euler-path`: directed and undirected, with edge ids. Refs: K S. LC: eulerian_trail_directed, eulerian_trail_undirected
-- [ ] P1 `directed-mst`: Tarjan's O(m log n) Chu–Liu/Edmonds. Refs: K S. LC: directedmst
-- [ ] P1 `dominator-tree`. Refs: D B S. LC: dominatortree
-- [ ] P1 `k-shortest-walks`: Eppstein. Refs: D B S. LC: k_shortest_walk
-- [ ] P1 `min-mean-cycle`: Karp. Refs: D S
+- [x] P1 `euler-path`: directed and undirected, with edge ids. Refs: K S. LC: eulerian_trail_directed, eulerian_trail_undirected
+- [x] P1 `directed-mst`: Tarjan's O(m log n) Chu–Liu/Edmonds. Refs: K S. LC: directedmst
+- [x] P1 `dominator-tree`. Refs: D B S. LC: dominatortree
+- [x] P1 `k-shortest-walks`: Eppstein. Refs: D B S. LC: k_shortest_walk
+- [x] P1 `min-mean-cycle`: Karp. Refs: D S
 - [ ] P1 `chromatic-number`: O(2ⁿ n) inclusion–exclusion. Refs: D S. LC: chromatic_number
 - [ ] P1 `max-clique`: maximum clique / maximum independent set, for n up to about 60. Refs: K S. LC: maximum_independent_set
 - [ ] P1 `boruvka`: MST in O(m log n) with an implicit-edge oracle. Refs: S

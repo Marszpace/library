@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-90 files, 90 tested.
+95 files, 95 tested.
 
 ## misc
 
@@ -64,8 +64,13 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [bfs-01](lib/graph/bfs-01.h) | 0-1 BFS | O(n + m). | 🧪 | [bfs-01.stress.cpp](tests/graph/bfs-01.stress.cpp) |
 | [biconnected-components](lib/graph/biconnected-components.h) | Biconnected Components and Block-Cut Tree | O(n + m). | ✅ | [biconnected-components.biconnected_components.lc.cpp](tests/graph/biconnected-components.biconnected_components.lc.cpp), [biconnected-components.stress.cpp](tests/graph/biconnected-components.stress.cpp) |
 | [dijkstra](lib/graph/dijkstra.h) | Dijkstra's Algorithm | O((n + m) log m). | ✅ | [dijkstra.shortest_path.lc.cpp](tests/graph/dijkstra.shortest_path.lc.cpp), [dijkstra.stress.cpp](tests/graph/dijkstra.stress.cpp) |
+| [directed-mst](lib/graph/directed-mst.h) | Directed MST (minimum arborescence, Chu-Liu/Edmonds in O(m log n)) | O(m log m). | ✅ | [directed-mst.directedmst.lc.cpp](tests/graph/directed-mst.directedmst.lc.cpp), [directed-mst.stress.cpp](tests/graph/directed-mst.stress.cpp) |
+| [dominator-tree](lib/graph/dominator-tree.h) | Dominator Tree (Lengauer-Tarjan) | O(m log n). | ✅ | [dominator-tree.dominatortree.lc.cpp](tests/graph/dominator-tree.dominatortree.lc.cpp), [dominator-tree.stress.cpp](tests/graph/dominator-tree.stress.cpp) |
+| [euler-path](lib/graph/euler-path.h) | Euler Path / Circuit (Hierholzer) | O(n + m). | ✅ | [euler-path.eulerian_trail_directed.lc.cpp](tests/graph/euler-path.eulerian_trail_directed.lc.cpp), [euler-path.eulerian_trail_undirected.lc.cpp](tests/graph/euler-path.eulerian_trail_undirected.lc.cpp), [euler-path.stress.cpp](tests/graph/euler-path.stress.cpp) |
 | [floyd-warshall](lib/graph/floyd-warshall.h) | Floyd-Warshall | O(n^3). | 🧪 | [floyd-warshall.stress.cpp](tests/graph/floyd-warshall.stress.cpp) |
+| [k-shortest-walks](lib/graph/k-shortest-walks.h) | K Shortest Walks (Eppstein) | O(m log m + k log k) time, O(m log m) memory. | ✅ | [k-shortest-walks.k_shortest_walk.lc.cpp](tests/graph/k-shortest-walks.k_shortest_walk.lc.cpp), [k-shortest-walks.stress.cpp](tests/graph/k-shortest-walks.stress.cpp) |
 | [low-link](lib/graph/low-link.h) | Low-Link: Bridges, Articulation Points, 2-Edge-Connected Components | O(n + m). | ✅ | [low-link.stress.cpp](tests/graph/low-link.stress.cpp), [low-link.two_edge_connected_components.lc.cpp](tests/graph/low-link.two_edge_connected_components.lc.cpp) |
+| [min-mean-cycle](lib/graph/min-mean-cycle.h) | Minimum Mean Cycle (Karp) | O(nm) time, O(n^2) memory. | 🧪 | [min-mean-cycle.stress.cpp](tests/graph/min-mean-cycle.stress.cpp) |
 | [mst](lib/graph/mst.h) | Minimum Spanning Tree (Kruskal, Prim) | kruskal O(m log m); prim_dense O(n^2). | ✅ | [mst.minimum_spanning_tree.lc.cpp](tests/graph/mst.minimum_spanning_tree.lc.cpp), [mst.stress.cpp](tests/graph/mst.stress.cpp) |
 | [scc](lib/graph/scc.h) | Strongly Connected Components (Tarjan) | O(n + m). | ✅ | [scc.scc.lc.cpp](tests/graph/scc.scc.lc.cpp), [scc.stress.cpp](tests/graph/scc.stress.cpp) |
 | [topological-sort](lib/graph/topological-sort.h) | Topological Sort and Directed Cycle | O(n + m). | ✅ | [topological-sort.cycle_detection.lc.cpp](tests/graph/topological-sort.cycle_detection.lc.cpp), [topological-sort.stress.cpp](tests/graph/topological-sort.stress.cpp) |
