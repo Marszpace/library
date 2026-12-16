@@ -118,17 +118,17 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `double-ended-pq`: min-max heap or two heaps. Refs: +. LC: double_ended_priority_queue
 
 ## graph
-- [ ] P0 `dijkstra`: with path recovery. Refs: S. LC: shortest_path
-- [ ] P0 `bfs-01`: 0-1 BFS. Refs: S
-- [ ] P0 `bellman-ford`: negative cycle detection and recovery; difference constraints in the notes. Refs: K S
-- [ ] P0 `floyd-warshall`: with negative cycle handling. Refs: K S
-- [ ] P0 `topological-sort`: Kahn, cycle detection and recovery. Refs: K S. LC: cycle_detection
-- [ ] P0 `scc`: Tarjan, components in topological order, condensation DAG. Refs: K L S. LC: scc
-- [ ] P0 `two-sat`. Refs: K L S. LC: two_sat
-- [ ] P0 `low-link`: bridges, articulation points, 2-edge-connected components. Refs: L S. LC: two_edge_connected_components
-- [ ] P0 `biconnected-components`: BCCs and the block-cut tree. Refs: K D S. LC: biconnected_components
-- [ ] P0 `mst`: Kruskal, and Prim for dense graphs. Refs: S. LC: minimum_spanning_tree
-- [ ] P0 `undirected-cycle`: find any cycle in an undirected graph. Refs: S. LC: cycle_detection_undirected
+- [x] P0 `dijkstra`: with path recovery. Refs: S. LC: shortest_path
+- [x] P0 `bfs-01`: 0-1 BFS. Refs: S
+- [x] P0 `bellman-ford`: negative cycle detection and recovery; difference constraints in the notes. Refs: K S
+- [x] P0 `floyd-warshall`: with negative cycle handling. Refs: K S
+- [x] P0 `topological-sort`: Kahn, cycle detection and recovery. Refs: K S. LC: cycle_detection
+- [x] P0 `scc`: Tarjan, components in topological order, condensation DAG. Refs: K L S. LC: scc
+- [x] P0 `two-sat`. Refs: K L S. LC: two_sat
+- [x] P0 `low-link`: bridges, articulation points, 2-edge-connected components. Refs: L S. LC: two_edge_connected_components
+- [x] P0 `biconnected-components`: BCCs and the block-cut tree. Refs: K D S. LC: biconnected_components
+- [x] P0 `mst`: Kruskal, and Prim for dense graphs. Refs: S. LC: minimum_spanning_tree
+- [x] P0 `undirected-cycle`: find any cycle in an undirected graph. Refs: S. LC: cycle_detection_undirected
 - [ ] P1 `euler-path`: directed and undirected, with edge ids. Refs: K S. LC: eulerian_trail_directed, eulerian_trail_undirected
 - [ ] P1 `directed-mst`: Tarjan's O(m log n) Chu–Liu/Edmonds. Refs: K S. LC: directedmst
 - [ ] P1 `dominator-tree`. Refs: D B S. LC: dominatortree
@@ -164,9 +164,9 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `planar-min-cut`, `planar-gomory-hu`: via the dual graph. Refs: S
 
 ## flow: flows and matchings
-- [ ] P0 `dinic`: max flow with min cut recovery. Refs: K D B L S
-- [ ] P0 `min-cost-flow`: SSP with potentials (Dijkstra), negative edges handled. Refs: K B L S. LC: min_cost_b_flow (via a b-flow wrapper)
-- [ ] P0 `hopcroft-karp`: bipartite matching. Refs: K B L S. LC: bipartitematching
+- [x] P0 `dinic`: max flow with min cut recovery. Refs: K D B L S. LC: bipartitematching
+- [x] P0 `min-cost-flow`: SSP with potentials (Dijkstra), negative edges handled. Refs: K B L S. LC: min_cost_b_flow (via a b-flow wrapper)
+- [x] P0 `hopcroft-karp`: bipartite matching. Refs: K B L S. LC: bipartitematching
 - [ ] P1 `kuhn`: simple DFS augmenting matching. Refs: K S
 - [ ] P1 `min-vertex-cover`: König, from a maximum matching. Refs: K
 - [ ] P1 `push-relabel`: highest-label with gap heuristic. Refs: K
@@ -187,12 +187,12 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `weighted-bipartite-matching`: maximum weight (not necessarily perfect). Refs: K B
 
 ## tree
-- [ ] P0 `lca`: binary lifting with k-th ancestor and jump. Refs: K S. LC: lca, jump_on_tree
-- [ ] P0 `lca-rmq`: Euler tour + sparse table, O(1) query. Refs: K S
-- [ ] P0 `hld`: path and subtree decomposition (composes with segtree). Refs: K L S. LC: vertex_add_path_sum, vertex_set_path_composite, vertex_add_subtree_sum
-- [ ] P0 `centroid-decomposition`. Refs: D S. LC: frequency_table_of_tree_distance
-- [ ] P0 `rerooting`: generic all-roots DP. Refs: +. LC: tree_path_composite_sum
-- [ ] P0 `tree-diameter`: with path recovery. Refs: S. LC: tree_diameter
+- [x] P0 `lca`: binary lifting with k-th ancestor and jump. Refs: K S. LC: lca, jump_on_tree
+- [x] P0 `lca-rmq`: Euler tour + sparse table, O(1) query. Refs: K S
+- [x] P0 `hld`: path and subtree decomposition (composes with segtree). Refs: K L S. LC: vertex_add_path_sum, vertex_set_path_composite, vertex_add_subtree_sum
+- [x] P0 `centroid-decomposition`. Refs: D S. LC: frequency_table_of_tree_distance
+- [x] P0 `rerooting`: generic all-roots DP. Refs: +. LC: tree_path_composite_sum
+- [x] P0 `tree-diameter`: with path recovery. Refs: S. LC: tree_diameter
 - [ ] P1 `euler-tour`: tin/tout, subtree as a range. Refs: S
 - [ ] P1 `virtual-tree`: auxiliary (compressed) tree. Refs: K S
 - [ ] P1 `dsu-on-tree`: small-to-large. Refs: D S
@@ -337,8 +337,8 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `runs`: all maximal repetitions. Refs: +. LC: runenumerate
 
 ## geometry
-- [ ] P0 `point`: templated 2D point (exact and floating), cross, dot, orientation, polar (angle) sort. Refs: K B S. LC: sort_points_by_argument
-- [ ] P0 `convex-hull`: monotone chain. Refs: K B S. LC: static_convex_hull
+- [x] P0 `point`: templated 2D point (exact and floating), cross, dot, orientation, polar (angle) sort. Refs: K B S. LC: sort_points_by_argument
+- [x] P0 `convex-hull`: monotone chain. Refs: K B S. LC: static_convex_hull
 - [ ] P1 `lines-segments`: side-of, on-segment, distances, line and segment intersection, projection and reflection, linear transformation. Refs: K B S
 - [ ] P1 `polygon`: area, centroid, point in polygon, cut by a line. Refs: K B S
 - [ ] P1 `point-in-convex`: O(log n) inside test; line–hull intersection. Refs: K B
