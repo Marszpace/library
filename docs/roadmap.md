@@ -80,17 +80,17 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P1 `cht-monotone`: monotone slopes/queries convex hull trick with a deque. Refs: S
 - [x] P1 `implicit-treap`: split/merge, reverse, range ops with lazy tags. Refs: K B L S. LC: dynamic_sequence_range_affine_range_sum, range_reverse_range_sum
 - [x] P1 `link-cut-tree`: path aggregates, lazy path updates, reroot. Refs: K B L S. LC: dynamic_tree_vertex_add_path_sum, dynamic_tree_vertex_set_path_composite
-- [ ] P1 `wavelet-matrix`: k-th smallest, rank, frequency in a range. Refs: B S. LC: range_kth_smallest, static_range_frequency
+- [x] P1 `wavelet-matrix`: k-th smallest, rank, frequency in a range. Refs: B S. LC: range_kth_smallest, static_range_frequency
 - [ ] P1 `mo`: Mo's algorithm, with Hilbert order. Refs: K S. LC: static_range_inversions_query
 - [ ] P1 `mo-with-updates`: Mo with a time dimension. Refs: S
 - [ ] P1 `mo-rollback`: add-only Mo with rollback (Mo + DSU). Refs: S
-- [ ] P1 `ordered-set`: pb_ds tree with order statistics. Refs: K S. LC: predecessor_problem
-- [ ] P1 `binary-trie`: insert/erase/count, xor min/max, k-th. Refs: L. LC: set_xor_min
-- [ ] P1 `fast-set`: 64-ary bitset tree over [0, n): next/prev in O(log₆₄ n). Refs: L. LC: predecessor_problem
+- [x] P1 `ordered-set`: pb_ds tree with order statistics. Refs: K S. LC: ordered_set
+- [x] P1 `binary-trie`: insert/erase/count, xor min/max, k-th. Refs: L. LC: set_xor_min
+- [x] P1 `fast-set`: 64-ary bitset tree over [0, n): next/prev in O(log₆₄ n). Refs: L. LC: predecessor_problem
 - [x] P1 `cartesian-tree`. Refs: L S. LC: cartesian_tree
 - [ ] P1 `dynamic-connectivity`: offline, segment tree over time + rollback DSU. Refs: D S. LC: dynamic_graph_vertex_add_component_sum
 - [ ] P1 `sqrt-decomposition`: block template with lazy tags (including reverse). Refs: S
-- [ ] P1 `static-range-distinct`: offline distinct count in a range (BIT sweep). Refs: +. LC: static_range_count_distinct
+- [x] P1 `static-range-distinct`: offline distinct count in a range (BIT sweep). Refs: +. LC: static_range_count_distinct
 - [x] P1 `meldable-heap`: leftist/skew heap, with a persistent variant. Refs: S
 - [ ] P2 `persistent-array`. Refs: S
 - [ ] P2 `persistent-trie`: versioned binary trie (xor queries over ranges). Refs: S
