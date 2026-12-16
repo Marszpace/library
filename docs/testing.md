@@ -46,7 +46,7 @@ Requirements: Python 3.11+, g++ (C++20), and clang++ for the second header check
 
 - `test::rand_int(lo, hi)` (inclusive), `test::rand_real`, `test::rand_vec(n, lo, hi)`, `test::rand_tree(n)` (edge list; random, path-like and star-like shapes), `test::rand_graph(n, m, connected)`, and `test::rng()` (a `mt19937_64`).
 - `test::iters(base)` gives an iteration count scaled by `STRESS_SCALE`.
-- `CHECK(cond)`, `CHECK_EQ(a, b)` (prints both sides, including containers, pairs and `__int128`), and `CHECK_MSG(cond, string)`. On failure they print the location and the seed, then abort.
+- `CHECK(cond)`, `CHECK_EQ(a, b)` (prints both sides, including containers, pairs and `__int128`), and `CHECK_MSG(cond, string)`. On failure they print the location and the seed, then abort. They are expressions, so `x++, CHECK(ok)` and unbraced `if`s work.
 - `test::pass()` goes at the end of `main`.
 
 Pattern:

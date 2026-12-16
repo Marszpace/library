@@ -128,26 +128,18 @@ string show(const T& x) {
 
 inline void pass() { fprintf(stderr, "ok (SEED=%llu)\n", seed()); }
 
+// Operands are bound to reference parameters, so temporaries live until the check is done.
+template <class A, class B>
+void check_eq(const A& a, const B& b, const char* expr, const char* file, int line) {
+    if (!(a == b)) fail(file, line, string(expr) + "\n  left:  " + show(a) + "\n  right: " + show(b));
+}
+
 }  // namespace test
 
-#define CHECK(cond)                                                       \
-    do {                                                                  \
-        if (!(cond)) test::fail(__FILE__, __LINE__, #cond);               \
-    } while (0)
+// The checks are expressions, so they also work inside comma expressions and unbraced ifs.
+#define CHECK(cond) ((cond) ? void(0) : test::fail(__FILE__, __LINE__, #cond))
 
-#define CHECK_EQ(a, b)                                                                \
-    do {                                                                              \
-        /* copies: binding a reference to e.g. (temporary)[i] would dangle */         \
-        const auto check_a_ = (a);                                                    \
-        const auto check_b_ = (b);                                                    \
-        if (!(check_a_ == check_b_))                                                  \
-            test::fail(__FILE__, __LINE__,                                            \
-                       string(#a " == " #b "\n  left:  ") + test::show(check_a_) +    \
-                           "\n  right: " + test::show(check_b_));                     \
-    } while (0)
+#define CHECK_EQ(a, b) test::check_eq((a), (b), #a " == " #b, __FILE__, __LINE__)
 
 // CHECK with extra context, e.g. CHECK_MSG(ok, "n=" + to_string(n)).
-#define CHECK_MSG(cond, msg)                                                         \
-    do {                                                                             \
-        if (!(cond)) test::fail(__FILE__, __LINE__, string(#cond "\n  ") + (msg));   \
-    } while (0)
+#define CHECK_MSG(cond, msg) ((cond) ? void(0) : test::fail(__FILE__, __LINE__, string(#cond "\n  ") + (msg)))
