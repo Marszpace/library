@@ -14,6 +14,7 @@
  *   pow. Integer products are not reduced: use a modint for anything that can overflow.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct Matrix {

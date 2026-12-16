@@ -14,6 +14,7 @@
  * Complexity: build O(n); set, query, kth O(log n) time; set adds O(log n) nodes.
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct PersistentSegTree {

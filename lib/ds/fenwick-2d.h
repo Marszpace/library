@@ -12,6 +12,7 @@
  * Notes: For sparse or huge coordinates use fenwick-2d-offline.h.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct Fenwick2D {

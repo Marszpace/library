@@ -13,6 +13,7 @@
  *   For an arbitrary modulus (1e9 + 7) use poly/convolution-any-mod.h.
  */
 #pragma once
+#include <cassert>
 
 // Smallest primitive root of the prime mint::mod(), cached until the modulus changes.
 template <class mint>

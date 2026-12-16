@@ -14,6 +14,7 @@
  * Notes: Values created before a set_mod call are meaningless afterwards.
  */
 #pragma once
+#include <cassert>
 
 template <int ID = 0>
 struct DynamicMint {

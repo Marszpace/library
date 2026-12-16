@@ -13,6 +13,7 @@
  * Notes: build() does not reset; more adds after build() are fine (call build() again).
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct DifferenceArray {

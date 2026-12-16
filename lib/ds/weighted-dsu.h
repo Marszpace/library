@@ -20,6 +20,7 @@
  * Notes: A failed unite (contradiction) changes nothing.
  */
 #pragma once
+#include <cassert>
 
 // CUSTOMIZE: the group. Default: integers under addition.
 template <class V>

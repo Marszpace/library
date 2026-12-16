@@ -28,6 +28,7 @@
  *   LLONG_MAX overflows.
  */
 #pragma once
+#include <cassert>
 
 template <class L>
 struct LazySegTree {

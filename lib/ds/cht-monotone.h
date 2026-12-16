@@ -15,6 +15,7 @@
  *   other side, so do not mix them with each other. All queries require at least one line.
  */
 #pragma once
+#include <cassert>
 
 template <class T = long long, bool Max = false>
 struct MonotoneCHT {

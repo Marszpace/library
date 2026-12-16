@@ -13,6 +13,7 @@
  * Notes: For n > 64 use a bitset version of the same code.
  */
 #pragma once
+#include <cassert>
 
 struct MaxCliqueSolver {
     using ull = unsigned long long;

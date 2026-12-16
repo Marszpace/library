@@ -9,6 +9,7 @@
  */
 #pragma once
 #include "ds/fenwick-tree.h"
+#include <cassert>
 
 template <class T>
 vector<int> static_range_distinct(const vector<T>& a, const vector<pair<int, int>>& queries) {

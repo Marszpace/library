@@ -11,6 +11,7 @@
  * Complexity: O(3^k n + 2^k m log m) time, O(2^k n) memory.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct SteinerTree {

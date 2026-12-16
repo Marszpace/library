@@ -14,6 +14,7 @@
  *   below 2^61 - 2 never collide as single characters.
  */
 #pragma once
+#include <cassert>
 
 struct RollingHash {
     using ull = unsigned long long;

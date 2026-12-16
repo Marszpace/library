@@ -12,6 +12,7 @@
  * Complexity: build O(n); add, prefix, sum, get, lower_bound O(log n).
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct FenwickTree {

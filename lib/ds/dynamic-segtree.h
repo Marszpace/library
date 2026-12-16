@@ -10,6 +10,7 @@
  * Complexity: O(log n) per operation; O(log n) new nodes per set.
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct DynamicSegTree {

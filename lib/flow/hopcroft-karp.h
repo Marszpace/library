@@ -14,6 +14,7 @@
  * Notes: Recursive DFS (depth up to the augmenting path length).
  */
 #pragma once
+#include <cassert>
 
 struct HopcroftKarp {
     int nl, nr;

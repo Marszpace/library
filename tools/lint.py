@@ -11,6 +11,7 @@ Errors:
   - a local include does not resolve, a lib file includes something outside lib/,
     or there is an include cycle
   - a `#define NAME` in lib/ that is not guarded by `#ifndef NAME`
+  - a lib file that uses assert( without `#include <cassert>`
   - a test file with a bad name, or an LC test without its `// problem:` line
 Warnings:
   - a lib file that no test includes directly
@@ -36,9 +37,14 @@ def check_lib_file(path: Path, errors: list[str]) -> None:
     h = parse_header(path)
     errors += [f"{where}: {e}" for e in h.errors]
 
-    lines = path.read_text().splitlines()
+    text = path.read_text()
+    lines = text.splitlines()
     if not any(PRAGMA_ONCE_RE.match(line) for line in lines):
         errors.append(f"{where}: missing #pragma once")
+
+    # bits/stdc++.h does not include <cassert> on newer GCC (16+).
+    if re.search(r"\bassert\(", text) and "#include <cassert>" not in text:
+        errors.append(f"{where}: uses assert but does not '#include <cassert>'")
 
     # Every #define must sit inside an `#ifndef SAME_NAME` guard.
     open_guards: list[str | None] = []

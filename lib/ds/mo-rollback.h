@@ -13,6 +13,7 @@
  * Complexity: O(n sqrt(q)) add calls (blocks of n / sqrt(q)); reset O(sqrt(q)) times.
  */
 #pragma once
+#include <cassert>
 
 template <class Add, class Snap, class Roll, class Reset, class Answer>
 void mo_rollback(int n, const vector<pair<int, int>>& queries, Add add, Snap snapshot,

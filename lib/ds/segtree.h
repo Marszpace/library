@@ -17,6 +17,7 @@
  * Complexity: build O(n); set, query, max_right, min_left O(log n); get O(1).
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct SegTree {

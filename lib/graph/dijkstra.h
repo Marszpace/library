@@ -11,6 +11,7 @@
  * Notes: Negative weights: graph/bellman-ford.h; 0/1 weights: graph/bfs-01.h.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct ShortestPaths {

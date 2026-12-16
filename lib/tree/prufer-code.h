@@ -9,6 +9,7 @@
  * Complexity: O(n).
  */
 #pragma once
+#include <cassert>
 
 inline vector<int> prufer_encode(int n, const vector<pair<int, int>>& edges) {
     assert(n >= 2 && (int)edges.size() == n - 1);

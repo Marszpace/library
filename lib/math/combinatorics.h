@@ -15,6 +15,7 @@
  *   never contain 0 divisors. For n >= p use number-theory/lucas.h.
  */
 #pragma once
+#include <cassert>
 
 template <class mint>
 struct Combinatorics {

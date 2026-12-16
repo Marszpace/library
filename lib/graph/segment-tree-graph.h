@@ -16,6 +16,7 @@
  * Notes: Weights must be non-negative for dijkstra. Undirected: add both directions.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct SegTreeGraph {

@@ -13,6 +13,7 @@
  * Notes: erase only decrements counts (nodes are kept); erase requires count(x) >= cnt.
  */
 #pragma once
+#include <cassert>
 
 template <int BITS = 30>
 struct BinaryTrie {

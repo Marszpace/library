@@ -9,6 +9,7 @@
  * Notes: Not for sums (not idempotent): use prefix sums or a disjoint sparse table.
  */
 #pragma once
+#include <cassert>
 
 template <class T, class F>
 struct SparseTable {

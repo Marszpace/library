@@ -13,6 +13,7 @@
  * Complexity: add, query, split O(log n); all merges together O(total nodes) = O(adds log n).
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct MergeableSegTree {

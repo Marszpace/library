@@ -10,6 +10,7 @@
  */
 #pragma once
 #include "graph/dijkstra.h"
+#include <cassert>
 
 ShortestPaths<int> bfs_01(const vector<vector<pair<int, int>>>& g, int s) {
     int n = (int)g.size();

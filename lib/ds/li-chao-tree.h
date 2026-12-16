@@ -20,6 +20,7 @@
  *   range: ~30 nodes each, ~4 s); use LiChaoTree when the query points are known up front.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct LiChaoLine {

@@ -12,6 +12,7 @@
  *   the true count at k = chi, which does not happen in practice.
  */
 #pragma once
+#include <cassert>
 
 inline int chromatic_number(const vector<vector<int>>& adj) {
     int n = (int)adj.size();

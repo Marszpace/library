@@ -10,6 +10,7 @@
  * Complexity: build O(n log n) time and memory; query O(1).
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct DisjointSparseTable {

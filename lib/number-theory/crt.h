@@ -10,6 +10,7 @@
  */
 #pragma once
 #include "number-theory/extended-gcd.h"
+#include <cassert>
 
 pair<long long, long long> crt(const vector<long long>& r, const vector<long long>& m) {
     assert(r.size() == m.size());

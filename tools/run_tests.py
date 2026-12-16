@@ -37,7 +37,11 @@ from concat import concat
 BIN = CACHE / "bin"
 SRC = CACHE / "src"
 # A pasted lib file ends up between these two parts of the contest template.
-PRELUDE = "#include <bits/stdc++.h>\nusing namespace std;\n\n"
+# GCC 16+'s bits/stdc++.h no longer includes <cassert>, so a lib file that uses assert
+# must include it itself. To catch a missing include even inside uninstantiated templates,
+# assert is replaced by a macro naming an undeclared identifier; <cassert> redefines it.
+PRELUDE = ("#include <bits/stdc++.h>\n#undef assert\n"
+           "#define assert(...) lib_file_must_include_cassert\nusing namespace std;\n\n")
 SKELETON = "\nvoid solve() {}\n\nint main() {\n    solve();\n    return 0;\n}\n"
 
 

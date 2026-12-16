@@ -20,6 +20,8 @@ using namespace std;
 
 Nothing else is assumed. The contest template adds only `solve()` and `main()` after the pasted code, so lib files must not define global names `solve` or `main`. **Every shorthand a file uses is defined in that file or in a file it includes.**
 
+`bits/stdc++.h` does not guarantee every standard header: since GCC 16 it no longer includes `<cassert>`. A file that uses `assert` therefore has `#include <cassert>` itself, after its lib includes. `lint.py` enforces this, and the header check replaces `assert` after `bits/stdc++.h` with a macro that fails to compile (even inside uninstantiated templates) unless the file includes `<cassert>`.
+
 Scope: data structures and algorithms only. Contest boilerplate (fast IO, debug printing, the template) is kept in the editor and does not belong in `lib/`.
 
 ## 3. Shorthands: aliases and macros
@@ -42,7 +44,7 @@ Shorthands are welcome when they make code easier to read. Defining them safely:
 
 - A dependency is declared with **one line per file**: `#include "<path relative to lib/>"`, e.g. `#include "math/modint.h"`, placed right after `#pragma once`.
 - To insert a file into a solution, an inserter (such as an editor plugin) resolves these lines recursively, emits each dependency **once** with dependencies first, and strips exactly two kinds of lines: `#pragma once` and `#include "..."`. `tools/concat.py` is the reference implementation, and the header check compiles its output.
-- System headers (`#include <ext/pb_ds/assoc_container.hpp>`, ...) are allowed. `bits/stdc++.h` is never included by lib files, because it is assumed.
+- System headers (`#include <cassert>`, `#include <ext/pb_ds/assoc_container.hpp>`, ...) are allowed. They go after the lib includes and are kept when the file is pasted. `bits/stdc++.h` is never included by lib files, because it is assumed.
 - No include cycles, and lib files only include lib files.
 - **All lib files must compile together in one translation unit.** Global names must therefore be unique across the library. Prefer specific names (`MaxFlowEdge`, not `Edge`), or nest helper types inside the struct that uses them.
 

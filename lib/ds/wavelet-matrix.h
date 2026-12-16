@@ -15,6 +15,7 @@
  * Complexity: build O(n log n); every query O(log n) (plus O(log n) compression lookups).
  */
 #pragma once
+#include <cassert>
 
 struct WaveletBitVector {
     vector<unsigned long long> bits;

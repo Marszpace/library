@@ -17,6 +17,7 @@
  *   affine updates at n = 1e6: ~9 s here vs ~3 s); use this when the block logic is custom.
  */
 #pragma once
+#include <cassert>
 
 template <class L>
 struct SqrtSequence {

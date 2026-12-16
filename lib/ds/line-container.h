@@ -13,6 +13,7 @@
  * Source: the KACTL LineContainer idea (each line stores where its turn on the hull ends).
  */
 #pragma once
+#include <cassert>
 
 template <class T = long long, bool Max = false>
 struct LineContainer {

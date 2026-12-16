@@ -22,6 +22,7 @@
  *   cost[e] + p[from] - p[to] >= 0 if flow < upper and <= 0 if flow > lower.
  */
 #pragma once
+#include <cassert>
 
 template <class Cap, class Cost>
 struct MinCostFlow {

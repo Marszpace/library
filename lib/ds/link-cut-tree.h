@@ -16,6 +16,7 @@
  *   For values on edges, add a vertex per edge and link u - e - v. No beats (fail) support.
  */
 #pragma once
+#include <cassert>
 
 template <class L>
 struct LinkCutTree {

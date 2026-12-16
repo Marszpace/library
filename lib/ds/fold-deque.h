@@ -11,6 +11,7 @@
  * Complexity: amortized O(1) per operation (a side that runs empty takes half of the other).
  */
 #pragma once
+#include <cassert>
 
 template <class M>
 struct FoldDeque {

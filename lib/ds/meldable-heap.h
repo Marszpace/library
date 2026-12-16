@@ -15,6 +15,7 @@
  * Notes: T must be default-constructible (for the null node).
  */
 #pragma once
+#include <cassert>
 
 template <class T, class Cmp = less<T>, bool Persistent = false>
 struct MeldableHeap {

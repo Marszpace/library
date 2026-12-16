@@ -10,6 +10,7 @@
  * Notes: The result has n - k + 1 entries (none if k > n); k must be >= 1.
  */
 #pragma once
+#include <cassert>
 
 template <class T, class Better = less<T>>
 vector<int> sliding_window_index(const vector<T>& a, int k, Better better = Better()) {

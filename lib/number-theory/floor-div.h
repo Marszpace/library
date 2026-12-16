@@ -10,6 +10,7 @@
  * Complexity: O(1) per division; quotient_blocks O(sqrt n) time and size.
  */
 #pragma once
+#include <cassert>
 
 long long floor_div(long long a, long long b) {
     assert(b != 0);

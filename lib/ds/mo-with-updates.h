@@ -16,6 +16,7 @@
  * Complexity: O(n^(5/3)) callback calls for n ~ q ~ updates (blocks of n^(2/3)).
  */
 #pragma once
+#include <cassert>
 
 template <class Add, class Rem, class Apply, class Undo, class Answer>
 void mo_with_updates(int n, const vector<array<int, 3>>& queries, int num_updates, Add add,

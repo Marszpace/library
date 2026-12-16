@@ -11,6 +11,7 @@
  * Complexity: O(log min(|a|, |b|)).
  */
 #pragma once
+#include <cassert>
 
 array<long long, 3> ext_gcd(long long a, long long b) {
     // Invariants: old_r = a*old_x + b*old_y and r = a*x + b*y.

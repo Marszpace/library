@@ -15,6 +15,7 @@
  */
 #pragma once
 #include "graph/scc.h"
+#include <cassert>
 
 struct TwoSat {
     int n;

@@ -14,6 +14,7 @@
  */
 #pragma once
 #include "misc/binary-search.h"
+#include <cassert>
 
 template <class T, class F>
 T ternary_search_min(T lo, T hi, F f) {

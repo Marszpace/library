@@ -3,7 +3,7 @@
 Contest-ready C++20 CP library (Codeforces/AtCoder, around red level), KACTL-like but optimized for readability. Read `docs/conventions.md` before writing library code, and `docs/testing.md` before writing tests.
 
 ## Hard rules
-- Only `#include <bits/stdc++.h>` and `using namespace std;` may be assumed. Anything else a file uses (`ll`, aliases, macros) must be defined in that file or in a lib file it includes. Aliases use `using`; macros are wrapped in `#ifndef NAME`.
+- Only `#include <bits/stdc++.h>` and `using namespace std;` may be assumed. Anything else a file uses (`ll`, aliases, macros) must be defined in that file or in a lib file it includes. Aliases use `using`; macros are wrapped in `#ifndef NAME`. `assert` needs `#include <cassert>` (GCC 16's bits/stdc++.h dropped it).
 - One component per file in `lib/<category>/`. File names are unique across `lib/`. Global names are unique across the whole library (everything must compile in one TU).
 - Dependencies: `#include "<path relative to lib/>"` lines only, right after `#pragma once`.
 - Every lib file starts with the `/** Title / Description / Usage / Complexity [/ Notes / Source] */` header. Usage must show real call syntax.

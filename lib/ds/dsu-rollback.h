@@ -12,6 +12,7 @@
  * Complexity: find / unite / same O(log n); rollback O(1) per undone unite.
  */
 #pragma once
+#include <cassert>
 
 struct RollbackDSU {
     vector<int> p;               // p[x] < 0: root with size -p[x]

@@ -8,6 +8,7 @@
  * Complexity: O(n).
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 pair<T, vector<int>> tree_diameter(const vector<vector<pair<int, T>>>& g) {

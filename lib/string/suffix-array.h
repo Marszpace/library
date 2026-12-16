@@ -13,6 +13,7 @@
  */
 #pragma once
 #include "ds/sparse-table.h"
+#include <cassert>
 
 struct SuffixArray {
     struct Min {

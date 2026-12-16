@@ -19,6 +19,7 @@
  * Notes: no beats (fail) support. Recursion depth is O(log n) expected.
  */
 #pragma once
+#include <cassert>
 
 template <class L>
 struct ImplicitTreap {

@@ -14,6 +14,7 @@
  *   pow(k) needs k >= 0; for a negative k use a.inv().pow(-k).
  */
 #pragma once
+#include <cassert>
 
 template <unsigned int MOD>
 struct Mint {

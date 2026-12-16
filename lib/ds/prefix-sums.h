@@ -11,6 +11,7 @@
  * Notes: Use a wide enough T (long long, or a modint) for the totals, not just the values.
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct PrefixSum {

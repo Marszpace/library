@@ -15,6 +15,7 @@
  * Complexity: O(n sqrt(q)) callback calls (Hilbert order), plus O(q log q) sorting.
  */
 #pragma once
+#include <cassert>
 
 // Position of (x, y) along the Hilbert curve on a 2^lg x 2^lg grid.
 inline long long hilbert_order(int x, int y, int lg) {

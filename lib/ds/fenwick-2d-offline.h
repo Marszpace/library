@@ -13,6 +13,7 @@
  * Complexity: build O(k log k) for k reserved points; add / sum O(log^2 k); memory O(k log k).
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct OfflineFenwick2D {

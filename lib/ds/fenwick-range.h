@@ -12,6 +12,7 @@
  */
 #pragma once
 #include "ds/fenwick-tree.h"
+#include <cassert>
 
 template <class T>
 struct RangeFenwick {

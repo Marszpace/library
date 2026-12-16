@@ -19,6 +19,7 @@
  */
 #pragma once
 #include "ds/dsu-rollback.h"
+#include <cassert>
 
 template <class Op>
 struct OfflineTimeSegTree {

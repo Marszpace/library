@@ -15,6 +15,7 @@
 //   STRESS_SCALE=<x>  multiply all iteration counts (e.g. 10 for a long soak run)
 #pragma once
 #include <bits/stdc++.h>
+#include <cassert>  // not part of bits/stdc++.h on GCC 16+
 using namespace std;
 
 namespace test {

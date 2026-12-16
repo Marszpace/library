@@ -12,6 +12,7 @@
  * Notes: next / prev accept any i (out-of-range values are clamped).
  */
 #pragma once
+#include <cassert>
 
 struct FastSet {
     using ull = unsigned long long;

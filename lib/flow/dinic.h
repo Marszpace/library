@@ -12,6 +12,7 @@
  * Notes: Recursive DFS (depth up to n).
  */
 #pragma once
+#include <cassert>
 
 template <class Cap>
 struct Dinic {

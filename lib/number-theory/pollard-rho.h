@@ -13,6 +13,7 @@
  */
 #pragma once
 #include "number-theory/miller-rabin.h"
+#include <cassert>
 
 // A nontrivial divisor of composite n.
 ull find_divisor(ull n) {

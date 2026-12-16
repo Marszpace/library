@@ -16,6 +16,7 @@
  * Notes: For n around 1e9, or only a prime list, use number-theory/segmented-sieve.h.
  */
 #pragma once
+#include <cassert>
 
 struct LinearSieve {
     int n;

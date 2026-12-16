@@ -16,6 +16,7 @@
  */
 #pragma once
 #include "ds/dsu.h"
+#include <cassert>
 
 template <class T, class F>
 pair<T, vector<pair<int, int>>> boruvka(int n, F oracle) {

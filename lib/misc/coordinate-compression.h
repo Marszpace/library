@@ -12,6 +12,7 @@
  * Complexity: build O(n log n); each query O(log n).
  */
 #pragma once
+#include <cassert>
 
 template <class T>
 struct CoordCompress {
