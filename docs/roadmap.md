@@ -70,14 +70,14 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `sparse-table`: idempotent static RMQ in O(1). Refs: K L S. LC: staticrmq
 - [x] P0 `monotone-queue`: sliding window min/max (monotone deque). Refs: S
 - [x] P0 `fold-deque`: queue/deque of monoid elements with O(1) fold (two stacks). Refs: S. LC: queue_operate_all_composite, deque_operate_all_composite
-- [ ] P1 `disjoint-sparse-table`: static associative range queries in O(1). Refs: S
+- [x] P1 `disjoint-sparse-table`: static associative range queries in O(1). Refs: S. LC: static_range_sum
 - [x] P1 `segtree-beats`: chmin/chmax/add with sum (the `fail` hook of `lazy-segtree` + `LazyChminChmaxAddSum`, `LazyModSum` in `monoids`). Refs: D B S. LC: range_chmin_chmax_add_range_sum
-- [ ] P1 `persistent-segtree`: versions, k-th smallest in a range. Refs: D S. LC: range_kth_smallest
-- [ ] P1 `dynamic-segtree`: indices up to 1e18 with lazily created nodes. Refs: L S. LC: point_set_range_composite_large_array
-- [ ] P1 `segtree-merge`: merging segment trees (small-to-large on trees). Refs: S
-- [ ] P1 `li-chao-tree`: line and segment add, min query; a dynamic (sparse) version. Refs: D L S. LC: line_add_get_min, segment_add_get_min
-- [ ] P1 `line-container`: fully dynamic CHT (KACTL-style). Refs: K B L S
-- [ ] P1 `cht-monotone`: monotone slopes/queries convex hull trick with a deque. Refs: S
+- [x] P1 `persistent-segtree`: versions, k-th smallest in a range. Refs: D S. LC: range_kth_smallest
+- [x] P1 `dynamic-segtree`: indices up to 1e18 with lazily created nodes. Refs: L S. LC: point_set_range_composite_large_array
+- [x] P1 `segtree-merge`: merging segment trees (small-to-large on trees). Refs: S
+- [x] P1 `li-chao-tree`: line and segment add, min query; a dynamic (sparse) version. Refs: D L S. LC: line_add_get_min, segment_add_get_min
+- [x] P1 `line-container`: fully dynamic CHT (KACTL-style). Refs: K B L S. LC: line_add_get_min
+- [x] P1 `cht-monotone`: monotone slopes/queries convex hull trick with a deque. Refs: S
 - [ ] P1 `implicit-treap`: split/merge, reverse, range ops with lazy tags. Refs: K B L S. LC: dynamic_sequence_range_affine_range_sum, range_reverse_range_sum
 - [ ] P1 `link-cut-tree`: path aggregates, lazy path updates, reroot. Refs: K B L S. LC: dynamic_tree_vertex_add_path_sum, dynamic_tree_vertex_set_path_composite
 - [ ] P1 `wavelet-matrix`: k-th smallest, rank, frequency in a range. Refs: B S. LC: range_kth_smallest, static_range_frequency
