@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-95 files, 95 tested.
+100 files, 100 tested.
 
 ## misc
 
@@ -24,7 +24,7 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [cht-monotone](lib/ds/cht-monotone.h) | Monotone Convex Hull Trick | amortized O(1) per add, O(log n) per query, amortized O(1) per monotone query. | 🧪 | [cht-monotone.stress.cpp](tests/ds/cht-monotone.stress.cpp) |
 | [difference-array](lib/ds/difference-array.h) | Difference Arrays (1D and 2D) | add O(1); build O(n) / O(nm). | 🧪 | [difference-array.stress.cpp](tests/ds/difference-array.stress.cpp) |
 | [disjoint-sparse-table](lib/ds/disjoint-sparse-table.h) | Disjoint Sparse Table | build O(n log n) time and memory; query O(1). | ✅ | [disjoint-sparse-table.static_range_sum.lc.cpp](tests/ds/disjoint-sparse-table.static_range_sum.lc.cpp), [disjoint-sparse-table.stress.cpp](tests/ds/disjoint-sparse-table.stress.cpp) |
-| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp), [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
+| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp), [steiner-tree.stress.cpp](tests/graph/steiner-tree.stress.cpp), [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
 | [dsu-rollback](lib/ds/dsu-rollback.h) | DSU with Rollback | find / unite / same O(log n); rollback O(1) per undone unite. | ✅ | [dsu-rollback.persistent_unionfind.lc.cpp](tests/ds/dsu-rollback.persistent_unionfind.lc.cpp), [dsu-rollback.stress.cpp](tests/ds/dsu-rollback.stress.cpp) |
 | [dynamic-connectivity](lib/ds/dynamic-connectivity.h) | Offline Dynamic Connectivity (segment tree over time) | O(T + k log T) applies and undoes for k operations; with the DSU, O(k log T log n) overall. | ✅ | [dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp](tests/ds/dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp), [dynamic-connectivity.stress.cpp](tests/ds/dynamic-connectivity.stress.cpp) |
 | [dynamic-segtree](lib/ds/dynamic-segtree.h) | Dynamic (Sparse) Segment Tree | O(log n) per operation; O(log n) new nodes per set. | ✅ | [dynamic-segtree.point_set_range_composite_large_array.lc.cpp](tests/ds/dynamic-segtree.point_set_range_composite_large_array.lc.cpp), [dynamic-segtree.stress.cpp](tests/ds/dynamic-segtree.stress.cpp) |
@@ -63,6 +63,9 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [bellman-ford](lib/graph/bellman-ford.h) | Bellman-Ford | O(nm). | 🧪 | [bellman-ford.stress.cpp](tests/graph/bellman-ford.stress.cpp) |
 | [bfs-01](lib/graph/bfs-01.h) | 0-1 BFS | O(n + m). | 🧪 | [bfs-01.stress.cpp](tests/graph/bfs-01.stress.cpp) |
 | [biconnected-components](lib/graph/biconnected-components.h) | Biconnected Components and Block-Cut Tree | O(n + m). | ✅ | [biconnected-components.biconnected_components.lc.cpp](tests/graph/biconnected-components.biconnected_components.lc.cpp), [biconnected-components.stress.cpp](tests/graph/biconnected-components.stress.cpp) |
+| [chromatic-number](lib/graph/chromatic-number.h) | Chromatic Number | O(2^n n) time, O(2^n) memory (8 bytes per subset). n <= ~24. | ✅ | [chromatic-number.chromatic_number.lc.cpp](tests/graph/chromatic-number.chromatic_number.lc.cpp), [chromatic-number.stress.cpp](tests/graph/chromatic-number.stress.cpp) |
+| [complement-bfs](lib/graph/complement-bfs.h) | BFS in the Complement Graph | O(n + m). | 🧪 | [complement-bfs.stress.cpp](tests/graph/complement-bfs.stress.cpp) |
+| [count-cycles-3-4](lib/graph/count-cycles-3-4.h) | Triangle and 4-Cycle Counting | O(n + m sqrt m) each. | ✅ | [count-cycles-3-4.enumerate_triangles.lc.cpp](tests/graph/count-cycles-3-4.enumerate_triangles.lc.cpp), [count-cycles-3-4.stress.cpp](tests/graph/count-cycles-3-4.stress.cpp) |
 | [dijkstra](lib/graph/dijkstra.h) | Dijkstra's Algorithm | O((n + m) log m). | ✅ | [dijkstra.shortest_path.lc.cpp](tests/graph/dijkstra.shortest_path.lc.cpp), [dijkstra.stress.cpp](tests/graph/dijkstra.stress.cpp) |
 | [directed-mst](lib/graph/directed-mst.h) | Directed MST (minimum arborescence, Chu-Liu/Edmonds in O(m log n)) | O(m log m). | ✅ | [directed-mst.directedmst.lc.cpp](tests/graph/directed-mst.directedmst.lc.cpp), [directed-mst.stress.cpp](tests/graph/directed-mst.stress.cpp) |
 | [dominator-tree](lib/graph/dominator-tree.h) | Dominator Tree (Lengauer-Tarjan) | O(m log n). | ✅ | [dominator-tree.dominatortree.lc.cpp](tests/graph/dominator-tree.dominatortree.lc.cpp), [dominator-tree.stress.cpp](tests/graph/dominator-tree.stress.cpp) |
@@ -70,9 +73,11 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [floyd-warshall](lib/graph/floyd-warshall.h) | Floyd-Warshall | O(n^3). | 🧪 | [floyd-warshall.stress.cpp](tests/graph/floyd-warshall.stress.cpp) |
 | [k-shortest-walks](lib/graph/k-shortest-walks.h) | K Shortest Walks (Eppstein) | O(m log m + k log k) time, O(m log m) memory. | ✅ | [k-shortest-walks.k_shortest_walk.lc.cpp](tests/graph/k-shortest-walks.k_shortest_walk.lc.cpp), [k-shortest-walks.stress.cpp](tests/graph/k-shortest-walks.stress.cpp) |
 | [low-link](lib/graph/low-link.h) | Low-Link: Bridges, Articulation Points, 2-Edge-Connected Components | O(n + m). | ✅ | [low-link.stress.cpp](tests/graph/low-link.stress.cpp), [low-link.two_edge_connected_components.lc.cpp](tests/graph/low-link.two_edge_connected_components.lc.cpp) |
+| [max-clique](lib/graph/max-clique.h) | Maximum Clique / Maximum Independent Set | exponential; fast for n <= 64 on random graphs, and for n <= ~40 always. | ✅ | [max-clique.maximum_independent_set.lc.cpp](tests/graph/max-clique.maximum_independent_set.lc.cpp), [max-clique.stress.cpp](tests/graph/max-clique.stress.cpp) |
 | [min-mean-cycle](lib/graph/min-mean-cycle.h) | Minimum Mean Cycle (Karp) | O(nm) time, O(n^2) memory. | 🧪 | [min-mean-cycle.stress.cpp](tests/graph/min-mean-cycle.stress.cpp) |
 | [mst](lib/graph/mst.h) | Minimum Spanning Tree (Kruskal, Prim) | kruskal O(m log m); prim_dense O(n^2). | ✅ | [mst.minimum_spanning_tree.lc.cpp](tests/graph/mst.minimum_spanning_tree.lc.cpp), [mst.stress.cpp](tests/graph/mst.stress.cpp) |
 | [scc](lib/graph/scc.h) | Strongly Connected Components (Tarjan) | O(n + m). | ✅ | [scc.scc.lc.cpp](tests/graph/scc.scc.lc.cpp), [scc.stress.cpp](tests/graph/scc.stress.cpp) |
+| [steiner-tree](lib/graph/steiner-tree.h) | Minimum Steiner Tree | O(3^k n + 2^k m log m) time, O(2^k n) memory. | ✅ | [steiner-tree.minimum_steiner_tree.lc.cpp](tests/graph/steiner-tree.minimum_steiner_tree.lc.cpp), [steiner-tree.stress.cpp](tests/graph/steiner-tree.stress.cpp) |
 | [topological-sort](lib/graph/topological-sort.h) | Topological Sort and Directed Cycle | O(n + m). | ✅ | [topological-sort.cycle_detection.lc.cpp](tests/graph/topological-sort.cycle_detection.lc.cpp), [topological-sort.stress.cpp](tests/graph/topological-sort.stress.cpp) |
 | [two-sat](lib/graph/two-sat.h) | 2-SAT | O(n + clauses); at_most_one adds k - 1 variables and 3(k - 1) clauses. | ✅ | [two-sat.stress.cpp](tests/graph/two-sat.stress.cpp), [two-sat.two_sat.lc.cpp](tests/graph/two-sat.two_sat.lc.cpp) |
 | [undirected-cycle](lib/graph/undirected-cycle.h) | Cycle in an Undirected Graph | O(n + m). | ✅ | [undirected-cycle.cycle_detection_undirected.lc.cpp](tests/graph/undirected-cycle.cycle_detection_undirected.lc.cpp), [undirected-cycle.stress.cpp](tests/graph/undirected-cycle.stress.cpp) |
