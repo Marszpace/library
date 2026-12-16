@@ -4,7 +4,7 @@
  *   Monoids:    MonoidSum, MonoidMin, MonoidMax, MonoidMinIndex, MonoidMaxIndex,
  *               MonoidMinCount, MonoidAffine (composition of x -> a*x + b, left to right).
  *   Lazy specs: LazyAddSum, LazyAddMin, LazyAddMax, LazyAssignSum, LazyAssignMin,
- *               LazyAssignMax, LazyAffineSum.
+ *               LazyAssignMax, LazyAffineSum, LazyNone<M> (any monoid M, no tags).
  *   Beats specs (use LazySegTree's fail hook):
  *     LazyChminChmaxAddSum: range chmin / chmax / add / assign; query sum, min and max.
  *     LazyModSum:           range a[i] %= m; query sum and max.
@@ -271,4 +271,17 @@ struct LazyModSum {
         x.failed = true;
         return x;
     }
+};
+
+// A monoid M as a lazy spec with no real tags, for structures that require one
+// (ImplicitTreap, LinkCutTree) when only point updates are needed.
+template <class M>
+struct LazyNone {
+    using T = typename M::T;
+    using F = bool;
+    static T e() { return M::e(); }
+    static T op(const T& a, const T& b) { return M::op(a, b); }
+    static F id() { return false; }
+    static F compose(const F&, const F&) { return false; }
+    static T apply(const F&, const T& x) { return x; }
 };
