@@ -1,0 +1,12 @@
+{
+  "std": "c++20",
+  "warnings": ["-Wall", "-Wextra", "-Wshadow"],
+  "stress_flags": ["-O1", "-g", "-fsanitize=address,undefined", "-fno-sanitize-recover=all", "-D_GLIBCXX_DEBUG", "-D_GLIBCXX_DEBUG_PEDANTIC"],
+  "lc_flags": ["-O2"],
+  "stress_timeout_sec": 120,
+  "library_checker": {
+    "repo": "https://github.com/yosupo06/library-checker-problems.git",
+    "commit": "6a94d97d96c5857de0c4b2a96ff85b49062ce9d3",
+    "tle_fail_factor": 2.0
+  }
+}

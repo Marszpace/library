@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Toolchain versions
+        run: |
+          g++ --version | head -1
+          clang++ --version | head -1
+
+      - name: Lint
+        run: python3 tools/lint.py
+
+      - name: Catalog is up to date
+        run: python3 tools/gen_catalog.py --check
+
+      - name: Header check (g++ and clang++)
+        run: python3 tools/run_tests.py --kind header
+
+      - name: Stress tests
+        run: python3 tools/run_tests.py --kind stress
+
+      # Generated Library Checker data is cached per pinned commit and set of problems.
+      - name: Library Checker cache key
+        id: lckey
+        run: |
+          commit=$(python3 -c "import json; print(json.load(open('tools/config.json'))['library_checker']['commit'])")
+          problems=$(find tests -name '*.lc.cpp' | sed -E 's/.*\.([^.]+)\.lc\.cpp$/\1/' | sort -u | tr '\n' ' ')
+          echo "key=lc-${commit}-$(echo "$problems" | sha256sum | cut -c1-16)" >> "$GITHUB_OUTPUT"
+          echo "restore=lc-${commit}-" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/cache@v4
+        with:
+          path: .cache/library-checker-problems
+          key: ${{ steps.lckey.outputs.key }}
+          restore-keys: ${{ steps.lckey.outputs.restore }}
+
+      - name: Library Checker tests
+        run: python3 tools/run_tests.py --kind lc
