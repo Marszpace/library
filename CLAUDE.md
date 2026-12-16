@@ -12,6 +12,9 @@ Contest-ready C++20 CP library (Codeforces/AtCoder, around red level), KACTL-lik
 - Scope is data structures and algorithms only. No contest boilerplate (fast IO, debug macros, templates): the user keeps those in their editor.
 - The user's template is just `bits/stdc++.h`, `using namespace std;`, then `void solve()` and `int main()`. Lib code is pasted above `solve()`, so never define global `solve` or `main`.
 
+## Scope and references
+`docs/roadmap.md` is the master list (P0, then P1, then P2). Each item names the reference libraries that have it (KACTL, the team's KACTL fork, ttamx/icpc-book, ttamx/cp-library, ShahjalalShohag/code-library). To read their approach, shallow-clone the reference read-only next to this repo (e.g. `git clone --depth 1 https://github.com/ttamx/cp-library ../ttamx/cp-library`; the fork needs `--branch vn-icpc-danang-2026-fill`). Use them for ideas only: rewrite to our conventions and never copy code as is.
+
 ## Adding a component (definition of done)
 1. Write `lib/<category>/<name>.h` with a complete header.
 2. Write `tests/<category>/<name>.stress.cpp`, which compares against a brute force using `tests/test-utils.h` and covers edge cases (n = 0/1, extremes, duplicates).

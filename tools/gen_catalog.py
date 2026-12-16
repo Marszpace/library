@@ -16,7 +16,7 @@ from common import ROOT, classify_test, lib_files, parse_header, rel, tests_by_l
 OUT = ROOT / "CATALOG.md"
 
 # Display order of categories; unknown ones are appended alphabetically.
-CATEGORY_ORDER = ["misc", "ds", "graph", "tree", "math", "number-theory", "poly", "string", "geometry", "dp"]
+CATEGORY_ORDER = ["misc", "ds", "graph", "flow", "tree", "math", "number-theory", "poly", "string", "geometry", "dp"]
 
 
 def cell(text: str) -> str:

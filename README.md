@@ -57,7 +57,7 @@ The first prints the files plus their dependencies; the second turns a solution 
 ## Layout
 
 ```
-lib/<category>/<name>.h       the library (misc, ds, graph, tree, math, number-theory, poly, string, geometry, dp)
+lib/<category>/<name>.h       the library (misc, ds, graph, flow, tree, math, number-theory, poly, string, geometry, dp)
 tests/<category>/*.stress.cpp randomized tests vs brute force (sanitizers on)
 tests/<category>/*.lc.cpp     Library Checker solutions (judged offline on official data)
 tests/test-utils.h            random generators and CHECK macros for stress tests

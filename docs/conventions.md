@@ -7,7 +7,7 @@ These rules keep the library readable, safe to paste, and consistent. `tools/lin
 - One component per file under `lib/<category>/`, e.g. `lib/ds/lazy-segtree.h`.
 - **File names are unique across all of `lib/`** (kebab-case). A bare name such as `lazy-segtree` identifies a component.
 - A file is a self-contained set of `struct`s and free functions. It does not depend on variables from the surrounding solution (no `n`, `a` or `MOD` "in scope") and it keeps no mutable global state.
-- Categories: `misc`, `ds`, `graph`, `tree`, `math`, `number-theory`, `poly`, `string`, `geometry`, `dp`. Add a new one only when a group of files clearly doesn't fit, and add it to `CATEGORY_ORDER` in `tools/gen_catalog.py`.
+- Categories: `misc`, `ds`, `graph`, `flow`, `tree`, `math`, `number-theory`, `poly`, `string`, `geometry`, `dp`. Add a new one only when a group of files clearly doesn't fit, and add it to `CATEGORY_ORDER` in `tools/gen_catalog.py`.
 
 ## 2. What may be assumed
 
