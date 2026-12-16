@@ -72,6 +72,7 @@ Guidelines:
 - Make the brute force *obviously* correct, even if it is slow.
 - Exercise every public operation and every template "mode" the header advertises.
 - Keep the default run under ~10 s; sanitizers slow code down by roughly 3–10x.
+- Tests of pb_ds containers (`gp_hash_table`, `tree`) must start with `#undef _GLIBCXX_DEBUG` and `#undef _GLIBCXX_DEBUG_PEDANTIC`, before any include. In debug mode pb_ds re-validates the whole container on every operation, which turns milliseconds into minutes.
 
 ## Writing a Library Checker test
 

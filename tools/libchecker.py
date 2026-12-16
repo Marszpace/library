@@ -62,6 +62,15 @@ def problem_dir(problem: str) -> Path:
     return found[0]
 
 
+def _unlimited_stack() -> None:
+    """Raise the stack limit as far as allowed (the generators and deep recursion need it)."""
+    _, hard = resource.getrlimit(resource.RLIMIT_STACK)
+    try:
+        resource.setrlimit(resource.RLIMIT_STACK, (hard, hard))
+    except (ValueError, OSError):
+        pass
+
+
 def ensure_generated(problem: str) -> Path:
     """Generate in/, out/ and the checker for a problem unless already cached."""
     ensure_repo()
@@ -75,6 +84,7 @@ def ensure_generated(problem: str) -> Path:
         cwd=REPO_DIR,
         capture_output=True,
         text=True,
+        preexec_fn=_unlimited_stack,  # on Linux, generate.py relies on the caller's stack limit
     )
     if res.returncode != 0:
         raise ToolError(f"generator failed for '{problem}':\n{res.stdout[-3000:]}{res.stderr[-3000:]}")
@@ -90,11 +100,6 @@ class CaseResult:
     detail: str = ""
 
 
-def _unlimited_stack() -> None:
-    try:
-        resource.setrlimit(resource.RLIMIT_STACK, (resource.RLIM_INFINITY, resource.RLIM_INFINITY))
-    except (ValueError, OSError):
-        pass
 
 
 def judge(binary: Path, problem: str) -> tuple[list[CaseResult], float]:

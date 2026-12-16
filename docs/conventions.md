@@ -81,6 +81,7 @@ Every lib file starts with this block:
 - Template on the value type where natural (`FenwickTree<T>`). Avoid templates that only obscure things.
 - Mark customization points clearly with a `// CUSTOMIZE:` comment (monoid ops, lazy tags, cost types).
 - Check preconditions with `assert`. It is caught by the sanitizer builds and costs nothing with `-DNDEBUG`.
+- Write `std::move` and `std::forward` qualified (clang warns on the unqualified forms, which the header check turns into errors).
 - Free functions are not `static` (an unused static function warns under `-Wall`). Use plain or `inline` functions.
 - Readability beats brevity: braces on multi-line bodies, descriptive names, one statement per line except for trivial cases. Formatting follows `.clang-format` (4 spaces, 100 columns); `// clang-format off` is fine around deliberately aligned code.
 - Speed still matters: no needless `map` where a `vector` works, no `endl`, and recursion only where depth is safe (or the header warns about it).

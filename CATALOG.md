@@ -4,10 +4,29 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-1 files, 1 tested.
+10 files, 10 tested.
+
+## misc
+
+| File | Title | Complexity | Status | Tests |
+|---|---|---|---|---|
+| [binary-search](lib/misc/binary-search.h) | Binary Search on the Answer | O(log(hi - lo)) calls of pred; the real version makes iters calls (default 100). | 🧪 | [binary-search.stress.cpp](tests/misc/binary-search.stress.cpp) |
+| [coordinate-compression](lib/misc/coordinate-compression.h) | Coordinate Compression | build O(n log n); each query O(log n). | 🧪 | [coordinate-compression.stress.cpp](tests/misc/coordinate-compression.stress.cpp) |
+| [custom-hash](lib/misc/custom-hash.h) | Anti-Hack Hash (splitmix64) | O(1) per hash (O(length) for strings). | ✅ | [custom-hash.associative_array.lc.cpp](tests/misc/custom-hash.associative_array.lc.cpp), [custom-hash.stress.cpp](tests/misc/custom-hash.stress.cpp) |
+| [ternary-search](lib/misc/ternary-search.h) | Ternary Search / Golden-Section Search | integers O(log(hi - lo)) calls of f; reals iters + 1 calls (default 200). | 🧪 | [ternary-search.stress.cpp](tests/misc/ternary-search.stress.cpp) |
+
+## ds
+
+| File | Title | Complexity | Status | Tests |
+|---|---|---|---|---|
+| [difference-array](lib/ds/difference-array.h) | Difference Arrays (1D and 2D) | add O(1); build O(n) / O(nm). | 🧪 | [difference-array.stress.cpp](tests/ds/difference-array.stress.cpp) |
+| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp) |
+| [dsu-rollback](lib/ds/dsu-rollback.h) | DSU with Rollback | find / unite / same O(log n); rollback O(1) per undone unite. | ✅ | [dsu-rollback.persistent_unionfind.lc.cpp](tests/ds/dsu-rollback.persistent_unionfind.lc.cpp), [dsu-rollback.stress.cpp](tests/ds/dsu-rollback.stress.cpp) |
+| [prefix-sums](lib/ds/prefix-sums.h) | Prefix Sums (1D and 2D) | build O(n) / O(nm); query O(1). | ✅ | [prefix-sums.static_range_sum.lc.cpp](tests/ds/prefix-sums.static_range_sum.lc.cpp), [prefix-sums.stress.cpp](tests/ds/prefix-sums.stress.cpp) |
+| [weighted-dsu](lib/ds/weighted-dsu.h) | Weighted DSU (Union-Find with Potentials) | amortized O(log n) per operation (union by size + path compression). | ✅ | [weighted-dsu.stress.cpp](tests/ds/weighted-dsu.stress.cpp), [weighted-dsu.unionfind_with_potential.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential.lc.cpp), [weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp) |
 
 ## math
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
-| [modint](lib/math/modint.h) | Modular Integer (compile-time modulus) | + - * O(1); inv() and / O(log MOD); pow(k) O(log k). | 🧪 | [modint.stress.cpp](tests/math/modint.stress.cpp) |
+| [modint](lib/math/modint.h) | Modular Integer (compile-time modulus) | + - * O(1); inv() and / O(log MOD); pow(k) O(log k). | ✅ | [weighted-dsu.unionfind_with_potential.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential.lc.cpp), [weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp](tests/ds/weighted-dsu.unionfind_with_potential_non_commutative_group.lc.cpp), [modint.stress.cpp](tests/math/modint.stress.cpp) |
