@@ -136,13 +136,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P1 `min-mean-cycle`: Karp. Refs: D S
 - [x] P1 `chromatic-number`: O(2ⁿ n) inclusion–exclusion. Refs: D S. LC: chromatic_number
 - [x] P1 `max-clique`: maximum clique / maximum independent set, for n up to about 60. Refs: K S. LC: maximum_independent_set
-- [ ] P1 `boruvka`: MST in O(m log n) with an implicit-edge oracle. Refs: S
+- [x] P1 `boruvka`: MST in O(m log n) with an implicit-edge oracle. Refs: S
 - [x] P1 `count-cycles-3-4`: triangle and 4-cycle counting. Refs: S. LC: enumerate_triangles
 - [x] P1 `complement-bfs`: BFS / components in the complement graph. Refs: S
-- [ ] P1 `segment-tree-graph`: shortest paths with range-to-range edges. Refs: S
+- [x] P1 `segment-tree-graph`: shortest paths with range-to-range edges. Refs: S
 - [x] P1 `steiner-tree`: O(3ᵏ n + 2ᵏ m log m). Refs: S. LC: minimum_steiner_tree
-- [ ] P1 `incremental-scc`: the time when each edge joins an SCC (offline D&C). Refs: +. LC: incremental_scc
-- [ ] P1 `manhattan-mst`: see geometry. Refs: K D B S. LC: manhattanmst
+- [x] P1 `incremental-scc`: the time when each edge joins an SCC (offline D&C). Refs: +. LC: incremental_scc
+- [x] P1 `manhattan-mst`: see geometry. Refs: K D B S. LC: manhattanmst
 - [ ] P2 `maximal-cliques`: Bron–Kerbosch. Refs: K
 - [ ] P2 `edge-coloring`: Vizing for simple graphs; bipartite Δ-coloring. Refs: K S
 - [ ] P2 `spfa`, `johnson`: all-pairs with negative edges. Refs: S
@@ -348,7 +348,7 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P1 `circle`: circle–line and circle–circle intersection, tangents, circumcircle. Refs: K B S
 - [ ] P1 `min-enclosing-circle`. Refs: K B
 - [ ] P1 `minkowski-sum`. Refs: D
-- [ ] P1 `manhattan-mst`. Refs: K D B S. LC: manhattanmst
+- [x] P1 `manhattan-mst`. Refs: K D B S. LC: manhattanmst
 - [ ] P1 `rectangle-union`: area of a union of rectangles. Refs: D S. LC: area_of_union_of_rectangles
 - [ ] P1 `angle`: exact angle type for sweeps. Refs: K B
 - [ ] P2 `circle-polygon-intersection`. Refs: K B

@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-100 files, 100 tested.
+104 files, 104 tested.
 
 ## misc
 
@@ -63,6 +63,7 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [bellman-ford](lib/graph/bellman-ford.h) | Bellman-Ford | O(nm). | 🧪 | [bellman-ford.stress.cpp](tests/graph/bellman-ford.stress.cpp) |
 | [bfs-01](lib/graph/bfs-01.h) | 0-1 BFS | O(n + m). | 🧪 | [bfs-01.stress.cpp](tests/graph/bfs-01.stress.cpp) |
 | [biconnected-components](lib/graph/biconnected-components.h) | Biconnected Components and Block-Cut Tree | O(n + m). | ✅ | [biconnected-components.biconnected_components.lc.cpp](tests/graph/biconnected-components.biconnected_components.lc.cpp), [biconnected-components.stress.cpp](tests/graph/biconnected-components.stress.cpp) |
+| [boruvka](lib/graph/boruvka.h) | Boruvka's MST with an Edge Oracle | O(log n) oracle calls plus O(n alpha(n)) per round. | 🧪 | [boruvka.stress.cpp](tests/graph/boruvka.stress.cpp) |
 | [chromatic-number](lib/graph/chromatic-number.h) | Chromatic Number | O(2^n n) time, O(2^n) memory (8 bytes per subset). n <= ~24. | ✅ | [chromatic-number.chromatic_number.lc.cpp](tests/graph/chromatic-number.chromatic_number.lc.cpp), [chromatic-number.stress.cpp](tests/graph/chromatic-number.stress.cpp) |
 | [complement-bfs](lib/graph/complement-bfs.h) | BFS in the Complement Graph | O(n + m). | 🧪 | [complement-bfs.stress.cpp](tests/graph/complement-bfs.stress.cpp) |
 | [count-cycles-3-4](lib/graph/count-cycles-3-4.h) | Triangle and 4-Cycle Counting | O(n + m sqrt m) each. | ✅ | [count-cycles-3-4.enumerate_triangles.lc.cpp](tests/graph/count-cycles-3-4.enumerate_triangles.lc.cpp), [count-cycles-3-4.stress.cpp](tests/graph/count-cycles-3-4.stress.cpp) |
@@ -71,12 +72,14 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [dominator-tree](lib/graph/dominator-tree.h) | Dominator Tree (Lengauer-Tarjan) | O(m log n). | ✅ | [dominator-tree.dominatortree.lc.cpp](tests/graph/dominator-tree.dominatortree.lc.cpp), [dominator-tree.stress.cpp](tests/graph/dominator-tree.stress.cpp) |
 | [euler-path](lib/graph/euler-path.h) | Euler Path / Circuit (Hierholzer) | O(n + m). | ✅ | [euler-path.eulerian_trail_directed.lc.cpp](tests/graph/euler-path.eulerian_trail_directed.lc.cpp), [euler-path.eulerian_trail_undirected.lc.cpp](tests/graph/euler-path.eulerian_trail_undirected.lc.cpp), [euler-path.stress.cpp](tests/graph/euler-path.stress.cpp) |
 | [floyd-warshall](lib/graph/floyd-warshall.h) | Floyd-Warshall | O(n^3). | 🧪 | [floyd-warshall.stress.cpp](tests/graph/floyd-warshall.stress.cpp) |
+| [incremental-scc](lib/graph/incremental-scc.h) | Incremental SCC (Offline) | O(m log m alpha(n)) time, O(n + m) memory. Iterative (no deep recursion). | ✅ | [incremental-scc.incremental_scc.lc.cpp](tests/graph/incremental-scc.incremental_scc.lc.cpp), [incremental-scc.stress.cpp](tests/graph/incremental-scc.stress.cpp) |
 | [k-shortest-walks](lib/graph/k-shortest-walks.h) | K Shortest Walks (Eppstein) | O(m log m + k log k) time, O(m log m) memory. | ✅ | [k-shortest-walks.k_shortest_walk.lc.cpp](tests/graph/k-shortest-walks.k_shortest_walk.lc.cpp), [k-shortest-walks.stress.cpp](tests/graph/k-shortest-walks.stress.cpp) |
 | [low-link](lib/graph/low-link.h) | Low-Link: Bridges, Articulation Points, 2-Edge-Connected Components | O(n + m). | ✅ | [low-link.stress.cpp](tests/graph/low-link.stress.cpp), [low-link.two_edge_connected_components.lc.cpp](tests/graph/low-link.two_edge_connected_components.lc.cpp) |
 | [max-clique](lib/graph/max-clique.h) | Maximum Clique / Maximum Independent Set | exponential; fast for n <= 64 on random graphs, and for n <= ~40 always. | ✅ | [max-clique.maximum_independent_set.lc.cpp](tests/graph/max-clique.maximum_independent_set.lc.cpp), [max-clique.stress.cpp](tests/graph/max-clique.stress.cpp) |
 | [min-mean-cycle](lib/graph/min-mean-cycle.h) | Minimum Mean Cycle (Karp) | O(nm) time, O(n^2) memory. | 🧪 | [min-mean-cycle.stress.cpp](tests/graph/min-mean-cycle.stress.cpp) |
-| [mst](lib/graph/mst.h) | Minimum Spanning Tree (Kruskal, Prim) | kruskal O(m log m); prim_dense O(n^2). | ✅ | [mst.minimum_spanning_tree.lc.cpp](tests/graph/mst.minimum_spanning_tree.lc.cpp), [mst.stress.cpp](tests/graph/mst.stress.cpp) |
+| [mst](lib/graph/mst.h) | Minimum Spanning Tree (Kruskal, Prim) | kruskal O(m log m); prim_dense O(n^2). | ✅ | [boruvka.stress.cpp](tests/graph/boruvka.stress.cpp), [mst.minimum_spanning_tree.lc.cpp](tests/graph/mst.minimum_spanning_tree.lc.cpp), [mst.stress.cpp](tests/graph/mst.stress.cpp) |
 | [scc](lib/graph/scc.h) | Strongly Connected Components (Tarjan) | O(n + m). | ✅ | [scc.scc.lc.cpp](tests/graph/scc.scc.lc.cpp), [scc.stress.cpp](tests/graph/scc.stress.cpp) |
+| [segment-tree-graph](lib/graph/segment-tree-graph.h) | Segment Tree Graph (Range Edges) | O(log n) per edge (memory too); dijkstra O(N log N) with N = 3n + #range edges plus O(log n) per range edge. | 🧪 | [segment-tree-graph.stress.cpp](tests/graph/segment-tree-graph.stress.cpp) |
 | [steiner-tree](lib/graph/steiner-tree.h) | Minimum Steiner Tree | O(3^k n + 2^k m log m) time, O(2^k n) memory. | ✅ | [steiner-tree.minimum_steiner_tree.lc.cpp](tests/graph/steiner-tree.minimum_steiner_tree.lc.cpp), [steiner-tree.stress.cpp](tests/graph/steiner-tree.stress.cpp) |
 | [topological-sort](lib/graph/topological-sort.h) | Topological Sort and Directed Cycle | O(n + m). | ✅ | [topological-sort.cycle_detection.lc.cpp](tests/graph/topological-sort.cycle_detection.lc.cpp), [topological-sort.stress.cpp](tests/graph/topological-sort.stress.cpp) |
 | [two-sat](lib/graph/two-sat.h) | 2-SAT | O(n + clauses); at_most_one adds k - 1 variables and 3(k - 1) clauses. | ✅ | [two-sat.stress.cpp](tests/graph/two-sat.stress.cpp), [two-sat.two_sat.lc.cpp](tests/graph/two-sat.two_sat.lc.cpp) |
@@ -154,4 +157,5 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
 | [convex-hull](lib/geometry/convex-hull.h) | Convex Hull (Monotone Chain) | O(n log n). | ✅ | [convex-hull.static_convex_hull.lc.cpp](tests/geometry/convex-hull.static_convex_hull.lc.cpp), [convex-hull.stress.cpp](tests/geometry/convex-hull.stress.cpp) |
+| [manhattan-mst](lib/geometry/manhattan-mst.h) | Manhattan MST | O(n log n). | ✅ | [manhattan-mst.manhattanmst.lc.cpp](tests/geometry/manhattan-mst.manhattanmst.lc.cpp), [manhattan-mst.stress.cpp](tests/geometry/manhattan-mst.stress.cpp) |
 | [point](lib/geometry/point.h) | 2D Point / Vector | O(1) per operation. | ✅ | [point.sort_points_by_argument.lc.cpp](tests/geometry/point.sort_points_by_argument.lc.cpp), [point.stress.cpp](tests/geometry/point.stress.cpp) |
