@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-81 files, 81 tested.
+88 files, 88 tested.
 
 ## misc
 
@@ -24,7 +24,7 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [cht-monotone](lib/ds/cht-monotone.h) | Monotone Convex Hull Trick | amortized O(1) per add, O(log n) per query, amortized O(1) per monotone query. | 🧪 | [cht-monotone.stress.cpp](tests/ds/cht-monotone.stress.cpp) |
 | [difference-array](lib/ds/difference-array.h) | Difference Arrays (1D and 2D) | add O(1); build O(n) / O(nm). | 🧪 | [difference-array.stress.cpp](tests/ds/difference-array.stress.cpp) |
 | [disjoint-sparse-table](lib/ds/disjoint-sparse-table.h) | Disjoint Sparse Table | build O(n log n) time and memory; query O(1). | ✅ | [disjoint-sparse-table.static_range_sum.lc.cpp](tests/ds/disjoint-sparse-table.static_range_sum.lc.cpp), [disjoint-sparse-table.stress.cpp](tests/ds/disjoint-sparse-table.stress.cpp) |
-| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp) |
+| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp), [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
 | [dsu-rollback](lib/ds/dsu-rollback.h) | DSU with Rollback | find / unite / same O(log n); rollback O(1) per undone unite. | ✅ | [dsu-rollback.persistent_unionfind.lc.cpp](tests/ds/dsu-rollback.persistent_unionfind.lc.cpp), [dsu-rollback.stress.cpp](tests/ds/dsu-rollback.stress.cpp) |
 | [dynamic-connectivity](lib/ds/dynamic-connectivity.h) | Offline Dynamic Connectivity (segment tree over time) | O(T + k log T) applies and undoes for k operations; with the DSU, O(k log T log n) overall. | ✅ | [dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp](tests/ds/dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp), [dynamic-connectivity.stress.cpp](tests/ds/dynamic-connectivity.stress.cpp) |
 | [dynamic-segtree](lib/ds/dynamic-segtree.h) | Dynamic (Sparse) Segment Tree | O(log n) per operation; O(log n) new nodes per set. | ✅ | [dynamic-segtree.point_set_range_composite_large_array.lc.cpp](tests/ds/dynamic-segtree.point_set_range_composite_large_array.lc.cpp), [dynamic-segtree.stress.cpp](tests/ds/dynamic-segtree.stress.cpp) |
@@ -85,11 +85,18 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
 | [centroid-decomposition](lib/tree/centroid-decomposition.h) | Centroid Decomposition | O(n log n) plus the callbacks (each vertex is in O(log n) components). | ✅ | [centroid-decomposition.frequency_table_of_tree_distance.lc.cpp](tests/tree/centroid-decomposition.frequency_table_of_tree_distance.lc.cpp), [centroid-decomposition.stress.cpp](tests/tree/centroid-decomposition.stress.cpp) |
+| [dsu-on-tree](lib/tree/dsu-on-tree.h) | DSU on Tree (small-to-large, "sack") | O(n log n) add / remove calls. | 🧪 | [dsu-on-tree.stress.cpp](tests/tree/dsu-on-tree.stress.cpp) |
+| [euler-tour](lib/tree/euler-tour.h) | Euler Tour (preorder numbering) | O(n). | 🧪 | [euler-tour.stress.cpp](tests/tree/euler-tour.stress.cpp) |
 | [hld](lib/tree/hld.h) | Heavy-Light Decomposition | build O(n); path O(log n) ranges; lca, kth_ancestor, jump O(log n). | ✅ | [hld.jump_on_tree.lc.cpp](tests/tree/hld.jump_on_tree.lc.cpp), [hld.stress.cpp](tests/tree/hld.stress.cpp), [hld.vertex_add_path_sum.lc.cpp](tests/tree/hld.vertex_add_path_sum.lc.cpp), [hld.vertex_add_subtree_sum.lc.cpp](tests/tree/hld.vertex_add_subtree_sum.lc.cpp), [hld.vertex_set_path_composite.lc.cpp](tests/tree/hld.vertex_set_path_composite.lc.cpp) |
+| [kruskal-reconstruction-tree](lib/tree/kruskal-reconstruction-tree.h) | Kruskal Reconstruction Tree | O(m log m). | 🧪 | [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
 | [lca](lib/tree/lca.h) | LCA by Binary Lifting | build O(n log n); each query O(log n). | ✅ | [lca.jump_on_tree.lc.cpp](tests/tree/lca.jump_on_tree.lc.cpp), [lca.lca.lc.cpp](tests/tree/lca.lca.lc.cpp), [lca.stress.cpp](tests/tree/lca.stress.cpp) |
-| [lca-rmq](lib/tree/lca-rmq.h) | LCA in O(1) (Euler Tour + Sparse Table) | build O(n log n); query O(1). | ✅ | [lca-rmq.lca.lc.cpp](tests/tree/lca-rmq.lca.lc.cpp), [lca-rmq.stress.cpp](tests/tree/lca-rmq.stress.cpp) |
+| [lca-rmq](lib/tree/lca-rmq.h) | LCA in O(1) (Euler Tour + Sparse Table) | build O(n log n); query O(1). | ✅ | [lca-rmq.lca.lc.cpp](tests/tree/lca-rmq.lca.lc.cpp), [lca-rmq.stress.cpp](tests/tree/lca-rmq.stress.cpp), [path-intersection.stress.cpp](tests/tree/path-intersection.stress.cpp) |
+| [path-intersection](lib/tree/path-intersection.h) | Intersection of Two Tree Paths | a constant number of LCA queries. | 🧪 | [path-intersection.stress.cpp](tests/tree/path-intersection.stress.cpp) |
+| [prufer-code](lib/tree/prufer-code.h) | Prüfer Code | O(n). | 🧪 | [prufer-code.stress.cpp](tests/tree/prufer-code.stress.cpp) |
 | [rerooting](lib/tree/rerooting.h) | Rerooting (all-roots tree DP) | O(n) calls of each function. | ✅ | [rerooting.stress.cpp](tests/tree/rerooting.stress.cpp), [rerooting.tree_path_composite_sum.lc.cpp](tests/tree/rerooting.tree_path_composite_sum.lc.cpp) |
 | [tree-diameter](lib/tree/tree-diameter.h) | Tree Diameter | O(n). | ✅ | [tree-diameter.stress.cpp](tests/tree/tree-diameter.stress.cpp), [tree-diameter.tree_diameter.lc.cpp](tests/tree/tree-diameter.tree_diameter.lc.cpp) |
+| [tree-hash](lib/tree/tree-hash.h) | Tree Isomorphism (canonical ids) | O(n log n). | ✅ | [tree-hash.rooted_tree_isomorphism_classification.lc.cpp](tests/tree/tree-hash.rooted_tree_isomorphism_classification.lc.cpp), [tree-hash.stress.cpp](tests/tree/tree-hash.stress.cpp) |
+| [virtual-tree](lib/tree/virtual-tree.h) | Virtual Tree (auxiliary tree) | O(k log k). | 🧪 | [virtual-tree.stress.cpp](tests/tree/virtual-tree.stress.cpp) |
 
 ## math
 
