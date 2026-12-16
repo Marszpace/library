@@ -197,11 +197,11 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P1 `virtual-tree`: auxiliary (compressed) tree. Refs: K S
 - [x] P1 `dsu-on-tree`: small-to-large. Refs: D S
 - [x] P1 `tree-hash`: rooted and unrooted isomorphism. Refs: D S. LC: rooted_tree_isomorphism_classification
-- [ ] P1 `static-top-tree`: path/subtree DP with point updates, including the rerooting version. Refs: B L. LC: point_set_tree_path_composite_sum
+- [x] P1 `static-top-tree`: path/subtree DP with point updates, including the rerooting version. Refs: B L. LC: point_set_tree_path_composite_sum, point_set_tree_path_composite_sum_fixed_root
 - [x] P1 `prufer-code`: encode and decode. Refs: S
 - [x] P1 `kruskal-reconstruction-tree`. Refs: S
 - [x] P1 `path-intersection`: intersection and union of two tree paths. Refs: S
-- [ ] P1 `contour-query`: centroid-based point add / range-of-distance sum. Refs: +. LC: vertex_add_range_contour_sum_on_tree
+- [x] P1 `contour-query`: centroid-based point add / range-of-distance sum. Refs: +. LC: vertex_add_range_contour_sum_on_tree, vertex_get_range_contour_add_on_tree
 - [ ] P2 `persistent-centroid`: persistent centroid decomposition. Refs: S
 - [ ] P2 `long-path-decomposition`: O(n) depth DP merging. Refs: S
 - [ ] P2 `dynamic-diameter`: diameter under edge weight updates. Refs: S
