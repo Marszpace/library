@@ -14,6 +14,7 @@
  * Notes: Recursive DFS (depth up to the augmenting path length).
  */
 #pragma once
+#include "flow/min-vertex-cover.h"
 #include <cassert>
 
 struct HopcroftKarp {
@@ -39,32 +40,8 @@ struct HopcroftKarp {
         return res;
     }
 
-    // Alternating BFS from free left vertices: cover = unvisited left + visited right.
-    pair<vector<int>, vector<int>> min_vertex_cover() const {
-        vector<char> vis_l(nl, false), vis_r(nr, false);
-        queue<int> q;
-        for (int l = 0; l < nl; l++) {
-            if (match_l[l] == -1) vis_l[l] = true, q.push(l);
-        }
-        while (!q.empty()) {
-            int l = q.front();
-            q.pop();
-            for (int r : adj[l]) {
-                if (vis_r[r] || match_l[l] == r) continue;
-                vis_r[r] = true;
-                int l2 = match_r[r];
-                if (l2 != -1 && !vis_l[l2]) vis_l[l2] = true, q.push(l2);
-            }
-        }
-        vector<int> cl, cr;
-        for (int l = 0; l < nl; l++) {
-            if (!vis_l[l]) cl.push_back(l);
-        }
-        for (int r = 0; r < nr; r++) {
-            if (vis_r[r]) cr.push_back(r);
-        }
-        return {cl, cr};
-    }
+    // Call after max_matching: minimum vertex cover (König), see flow/min-vertex-cover.h.
+    pair<vector<int>, vector<int>> min_vertex_cover() const { return konig_vertex_cover(adj, nr, match_l); }
 
 private:
     bool bfs() {  // dist[l] = layer of left vertex l; true if a free right vertex is reachable

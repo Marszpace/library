@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-104 files, 104 tested.
+109 files, 109 tested.
 
 ## misc
 
@@ -89,9 +89,14 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
-| [dinic](lib/flow/dinic.h) | Dinic's Max Flow | O(n^2 m) in general; O(m sqrt(n)) for unit-capacity bipartite matching. | ✅ | [dinic.bipartitematching.lc.cpp](tests/flow/dinic.bipartitematching.lc.cpp), [dinic.stress.cpp](tests/flow/dinic.stress.cpp) |
-| [hopcroft-karp](lib/flow/hopcroft-karp.h) | Hopcroft-Karp Bipartite Matching | O(m sqrt(n)). | ✅ | [hopcroft-karp.bipartitematching.lc.cpp](tests/flow/hopcroft-karp.bipartitematching.lc.cpp), [hopcroft-karp.stress.cpp](tests/flow/hopcroft-karp.stress.cpp) |
+| [dinic](lib/flow/dinic.h) | Dinic's Max Flow | O(n^2 m) in general; O(m sqrt(n)) for unit-capacity bipartite matching. | ✅ | [dinic.bipartitematching.lc.cpp](tests/flow/dinic.bipartitematching.lc.cpp), [dinic.stress.cpp](tests/flow/dinic.stress.cpp), [push-relabel.stress.cpp](tests/flow/push-relabel.stress.cpp) |
+| [global-min-cut](lib/flow/global-min-cut.h) | Global Minimum Cut (Stoer-Wagner) | O(n^3). | 🧪 | [global-min-cut.stress.cpp](tests/flow/global-min-cut.stress.cpp) |
+| [hopcroft-karp](lib/flow/hopcroft-karp.h) | Hopcroft-Karp Bipartite Matching | O(m sqrt(n)). | ✅ | [hopcroft-karp.bipartitematching.lc.cpp](tests/flow/hopcroft-karp.bipartitematching.lc.cpp), [hopcroft-karp.stress.cpp](tests/flow/hopcroft-karp.stress.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp), [min-vertex-cover.stress.cpp](tests/flow/min-vertex-cover.stress.cpp) |
+| [hungarian](lib/flow/hungarian.h) | Hungarian Algorithm (Assignment Problem) | O(n^2 m). | ✅ | [hungarian.assignment.lc.cpp](tests/flow/hungarian.assignment.lc.cpp), [hungarian.stress.cpp](tests/flow/hungarian.stress.cpp) |
+| [kuhn](lib/flow/kuhn.h) | Kuhn's Bipartite Matching | O(n m) worst case; max_matching repeats rounds without clearing marks in between, which is fast in practice. augment is O(n + m). | ✅ | [kuhn.bipartitematching.lc.cpp](tests/flow/kuhn.bipartitematching.lc.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp) |
 | [min-cost-flow](lib/flow/min-cost-flow.h) | Min-Cost Flow (successive shortest paths) and Min-Cost b-Flow | flow: O(F m log n) for total flow F (pseudo-polynomial, fast in practice), plus O(nm) when there are negative costs. min_cost_b_flow: O(m^2 log n log U) for U = max capacity / supply (polynomial), plus O(nm) for the duals. | ✅ | [min-cost-flow.min_cost_b_flow.lc.cpp](tests/flow/min-cost-flow.min_cost_b_flow.lc.cpp), [min-cost-flow.stress.cpp](tests/flow/min-cost-flow.stress.cpp) |
+| [min-vertex-cover](lib/flow/min-vertex-cover.h) | Minimum Vertex Cover in a Bipartite Graph (König) | O(n + m). | 🧪 | [min-vertex-cover.stress.cpp](tests/flow/min-vertex-cover.stress.cpp) |
+| [push-relabel](lib/flow/push-relabel.h) | Push-Relabel Max Flow (highest label, gap heuristic) | O(n^2 sqrt(m)). Gap and global relabeling heuristics; competitive with Dinic, and more robust on dense or adversarial graphs. | ✅ | [push-relabel.bipartitematching.lc.cpp](tests/flow/push-relabel.bipartitematching.lc.cpp), [push-relabel.stress.cpp](tests/flow/push-relabel.stress.cpp) |
 
 ## tree
 

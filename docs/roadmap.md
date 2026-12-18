@@ -167,13 +167,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `dinic`: max flow with min cut recovery. Refs: K D B L S. LC: bipartitematching
 - [x] P0 `min-cost-flow`: SSP with potentials (Dijkstra), negative edges handled. Refs: K B L S. LC: min_cost_b_flow (via a b-flow wrapper)
 - [x] P0 `hopcroft-karp`: bipartite matching. Refs: K B L S. LC: bipartitematching
-- [ ] P1 `kuhn`: simple DFS augmenting matching. Refs: K S
-- [ ] P1 `min-vertex-cover`: König, from a maximum matching. Refs: K
-- [ ] P1 `push-relabel`: highest-label with gap heuristic. Refs: K
-- [ ] P1 `hungarian`: assignment in O(n²m). Refs: K B S. LC: assignment
+- [x] P1 `kuhn`: simple DFS augmenting matching. Refs: K S
+- [x] P1 `min-vertex-cover`: König, from a maximum matching. Refs: K
+- [x] P1 `push-relabel`: highest-label with gap heuristic. Refs: K
+- [x] P1 `hungarian`: assignment in O(n²m). Refs: K B S. LC: assignment
 - [ ] P1 `general-matching`: Edmonds blossom, and the randomized (Tutte matrix) version. Refs: K B L S. LC: general_matching
 - [ ] P1 `flow-lower-bounds`: feasible circulation, max/min flow with lower bounds, also for min-cost flow. Refs: S
-- [ ] P1 `global-min-cut`: Stoer–Wagner. Refs: K S
+- [x] P1 `global-min-cut`: Stoer–Wagner. Refs: K S
 - [ ] P1 `gomory-hu`. Refs: K S
 - [ ] P1 `binary-optimization`: minimize submodular unary/pairwise/ternary terms by min cut. Refs: B L
 - [ ] P1 `max-closure`: maximum weight closure / project selection. Refs: S
