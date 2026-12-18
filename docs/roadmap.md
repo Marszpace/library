@@ -262,10 +262,11 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P1 `primitive-root`. Refs: D B S. LC: primitive_root
 - [x] P1 `discrete-root`: x^k ≡ a (mod p), all roots. Refs: D S. LC: kth_root_mod
 - [x] P1 `multiplicative-order`. Refs: S
-- [ ] P1 `prime-counting`: Lucy DP, generic over f(p); prime sums. Refs: D B S. LC: counting_primes
-- [ ] P1 `min25-sieve`: prefix sums of multiplicative functions. Refs: B S. LC: sum_of_multiplicative_function
-- [ ] P1 `du-sieve`: Dirichlet hyperbola / Du's sieve for φ and μ prefix sums. Refs: D. LC: sum_of_totient_function
-- [ ] P1 `dirichlet`: Dirichlet convolution, Möbius inversion helpers. Refs: S
+- [x] P1 `quotient-table`: values indexed by the quotients floor(n / i), shared by the prefix-sum sieves. Refs: +
+- [x] P1 `prime-counting`: Lucy DP, generic over f(p); prime sums. Refs: D B S. LC: counting_primes
+- [x] P1 `min25-sieve`: prefix sums of multiplicative functions. Refs: B S. LC: sum_of_multiplicative_function
+- [x] P1 `du-sieve`: Dirichlet hyperbola / Du's sieve for φ and μ prefix sums. Refs: D. LC: sum_of_totient_function
+- [x] P1 `dirichlet`: Dirichlet convolution, Möbius inversion helpers; products and inverses of prefix-sum tables. Refs: S. LC: dirichlet_convolution_and_prefix_sums, dirichlet_inverse_and_prefix_sums
 - [x] P1 `linear-diophantine`: two variables, all and non-negative solutions, counting in a box. Refs: S
 - [x] P1 `continued-fractions`: convergents, best rational approximation. Refs: K S
 - [x] P1 `stern-brocot`: tree navigation; fraction binary search. Refs: K S. LC: stern_brocot_tree
