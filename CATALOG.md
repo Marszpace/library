@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-139 files, 139 tested.
+140 files, 140 tested.
 
 ## misc
 
@@ -148,7 +148,8 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [floor-sum](lib/number-theory/floor-sum.h) | Floor Sums and the Universal Euclidean Algorithm | floor_sum O(log m). universal_euclid O(log max(p, q, l)) products (the exponents of its powers telescope); floor_power_sums O((k1 k2 (k1 + k2)) log) on top. | ✅ | [floor-sum.stress.cpp](tests/number-theory/floor-sum.stress.cpp), [floor-sum.sum_of_floor_of_linear.lc.cpp](tests/number-theory/floor-sum.sum_of_floor_of_linear.lc.cpp) |
 | [kth-root-integer](lib/number-theory/kth-root-integer.h) | Integer k-th Root | O(k) (a few exact checks of x^k). | ✅ | [kth-root-integer.kth_root_integer.lc.cpp](tests/number-theory/kth-root-integer.kth_root_integer.lc.cpp), [kth-root-integer.stress.cpp](tests/number-theory/kth-root-integer.stress.cpp) |
 | [linear-diophantine](lib/number-theory/linear-diophantine.h) | Linear Diophantine Equations in Two Variables | O(log min(\|a\|, \|b\|)); count_nonneg_le O(log max(a, b)). | 🧪 | [linear-diophantine.stress.cpp](tests/number-theory/linear-diophantine.stress.cpp) |
-| [miller-rabin](lib/number-theory/miller-rabin.h) | Miller-Rabin Primality Test | O(7 log n) modular multiplications. | ✅ | [miller-rabin.primality_test.lc.cpp](tests/number-theory/miller-rabin.primality_test.lc.cpp), [miller-rabin.stress.cpp](tests/number-theory/miller-rabin.stress.cpp), [mod-sqrt.stress.cpp](tests/number-theory/mod-sqrt.stress.cpp) |
+| [lucas](lib/number-theory/lucas.h) | Binomial Coefficients mod a Small Prime (Lucas) and mod Any m (Granville) | build O(p) / O(m); query O(log_p n) / O(sum over p \| m of log_p n + log m). | ✅ | [lucas.binomial_coefficient.lc.cpp](tests/number-theory/lucas.binomial_coefficient.lc.cpp), [lucas.stress.cpp](tests/number-theory/lucas.stress.cpp) |
+| [miller-rabin](lib/number-theory/miller-rabin.h) | Miller-Rabin Primality Test | O(7 log n) modular multiplications. | ✅ | [lucas.stress.cpp](tests/number-theory/lucas.stress.cpp), [miller-rabin.primality_test.lc.cpp](tests/number-theory/miller-rabin.primality_test.lc.cpp), [miller-rabin.stress.cpp](tests/number-theory/miller-rabin.stress.cpp), [mod-sqrt.stress.cpp](tests/number-theory/mod-sqrt.stress.cpp) |
 | [min-of-mod-linear](lib/number-theory/min-of-mod-linear.h) | Minimum of a Linear Function mod m, First Hit of a Range | O(log m) each. | ✅ | [min-of-mod-linear.min_of_mod_of_linear.lc.cpp](tests/number-theory/min-of-mod-linear.min_of_mod_of_linear.lc.cpp), [min-of-mod-linear.stress.cpp](tests/number-theory/min-of-mod-linear.stress.cpp) |
 | [min25-sieve](lib/number-theory/min25-sieve.h) | Min_25 Sieve (Prefix Sum of a Multiplicative Function) | about O(n^(3/4) / log n) in practice (n = 1e11 in ~1 s); O(sqrt n) memory. | ✅ | [min25-sieve.stress.cpp](tests/number-theory/min25-sieve.stress.cpp), [min25-sieve.sum_of_multiplicative_function.lc.cpp](tests/number-theory/min25-sieve.sum_of_multiplicative_function.lc.cpp) |
 | [mod-mul-64](lib/number-theory/mod-mul-64.h) | 64-bit Modular Multiplication and Power | mod_mul O(1) (one 128-bit division); mod_pow O(log e). | 🧪 | [mod-mul-64.stress.cpp](tests/number-theory/mod-mul-64.stress.cpp) |

@@ -253,7 +253,7 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `miller-rabin`: deterministic for 64-bit. Refs: K S. LC: primality_test
 - [x] P0 `pollard-rho`: 64-bit factorization, divisor enumeration. Refs: K B S. LC: factorize
 - [x] P0 `floor-div`: correct floor/ceil division for negatives, and quotient-block enumeration of ⌊n/i⌋. Refs: D. LC: enumerate_quotients
-- [ ] P1 `lucas`: nCr mod a small prime; generalized nCr mod any m (exLucas). Refs: D S. LC: binomial_coefficient
+- [x] P1 `lucas`: nCr mod a small prime; generalized nCr mod any m (exLucas). Refs: D S. LC: binomial_coefficient
 - [x] P1 `segmented-sieve`: primes in [L, R]; fast sieve up to about 1e9. Refs: K S. LC: enumerate_primes
 - [x] P1 `floor-sum`: Σ⌊(a·i+b)/m⌋; generalized (Σ i^k ⌊…⌋^l) variant. Refs: K B L S. LC: sum_of_floor_of_linear
 - [x] P1 `min-of-mod-linear`: min of (a·i+b) mod m, and the smallest x with l ≤ a·x mod p ≤ r. Refs: S. LC: min_of_mod_of_linear
