@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-111 files, 111 tested.
+114 files, 114 tested.
 
 ## misc
 
@@ -89,13 +89,16 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
+| [binary-optimization](lib/flow/binary-optimization.h) | Binary Optimization by Min Cut | one Dinic run; O(1) vertices and edges per term. | 🧪 | [binary-optimization.stress.cpp](tests/flow/binary-optimization.stress.cpp) |
 | [dinic](lib/flow/dinic.h) | Dinic's Max Flow | O(n^2 m) in general; O(m sqrt(n)) for unit-capacity bipartite matching. | ✅ | [dinic.bipartitematching.lc.cpp](tests/flow/dinic.bipartitematching.lc.cpp), [dinic.stress.cpp](tests/flow/dinic.stress.cpp), [push-relabel.stress.cpp](tests/flow/push-relabel.stress.cpp) |
+| [flow-lower-bounds](lib/flow/flow-lower-bounds.h) | Flow with Lower Bounds | one or two Dinic runs on n + 2 vertices and m + n + 1 edges. | 🧪 | [flow-lower-bounds.stress.cpp](tests/flow/flow-lower-bounds.stress.cpp) |
 | [general-matching](lib/flow/general-matching.h) | Maximum Matching in a General Graph (Edmonds' Blossom, Tutte Matrix) | max_matching O(n^3) (n <= ~1000); tutte_matching_size O(n^3). | ✅ | [general-matching.general_matching.lc.cpp](tests/flow/general-matching.general_matching.lc.cpp), [general-matching.stress.cpp](tests/flow/general-matching.stress.cpp) |
 | [global-min-cut](lib/flow/global-min-cut.h) | Global Minimum Cut (Stoer-Wagner) | O(n^3). | 🧪 | [global-min-cut.stress.cpp](tests/flow/global-min-cut.stress.cpp) |
 | [gomory-hu](lib/flow/gomory-hu.h) | Gomory-Hu Tree (Gusfield) | n - 1 runs of Dinic on the whole graph: O(n * maxflow). | 🧪 | [gomory-hu.stress.cpp](tests/flow/gomory-hu.stress.cpp) |
 | [hopcroft-karp](lib/flow/hopcroft-karp.h) | Hopcroft-Karp Bipartite Matching | O(m sqrt(n)). | ✅ | [hopcroft-karp.bipartitematching.lc.cpp](tests/flow/hopcroft-karp.bipartitematching.lc.cpp), [hopcroft-karp.stress.cpp](tests/flow/hopcroft-karp.stress.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp), [min-vertex-cover.stress.cpp](tests/flow/min-vertex-cover.stress.cpp) |
 | [hungarian](lib/flow/hungarian.h) | Hungarian Algorithm (Assignment Problem) | O(n^2 m). | ✅ | [hungarian.assignment.lc.cpp](tests/flow/hungarian.assignment.lc.cpp), [hungarian.stress.cpp](tests/flow/hungarian.stress.cpp) |
 | [kuhn](lib/flow/kuhn.h) | Kuhn's Bipartite Matching | O(n m) worst case; max_matching repeats rounds without clearing marks in between, which is fast in practice. augment is O(n + m). | ✅ | [kuhn.bipartitematching.lc.cpp](tests/flow/kuhn.bipartitematching.lc.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp) |
+| [max-closure](lib/flow/max-closure.h) | Maximum Weight Closure (Project Selection) | one Dinic run on n + 2 vertices and n + \|req\| edges. | 🧪 | [max-closure.stress.cpp](tests/flow/max-closure.stress.cpp) |
 | [min-cost-flow](lib/flow/min-cost-flow.h) | Min-Cost Flow (successive shortest paths) and Min-Cost b-Flow | flow: O(F m log n) for total flow F (pseudo-polynomial, fast in practice), plus O(nm) when there are negative costs. min_cost_b_flow: O(m^2 log n log U) for U = max capacity / supply (polynomial), plus O(nm) for the duals. | ✅ | [min-cost-flow.min_cost_b_flow.lc.cpp](tests/flow/min-cost-flow.min_cost_b_flow.lc.cpp), [min-cost-flow.stress.cpp](tests/flow/min-cost-flow.stress.cpp) |
 | [min-vertex-cover](lib/flow/min-vertex-cover.h) | Minimum Vertex Cover in a Bipartite Graph (König) | O(n + m). | 🧪 | [min-vertex-cover.stress.cpp](tests/flow/min-vertex-cover.stress.cpp) |
 | [push-relabel](lib/flow/push-relabel.h) | Push-Relabel Max Flow (highest label, gap heuristic) | O(n^2 sqrt(m)). Gap and global relabeling heuristics; competitive with Dinic, and more robust on dense or adversarial graphs. | ✅ | [push-relabel.bipartitematching.lc.cpp](tests/flow/push-relabel.bipartitematching.lc.cpp), [push-relabel.stress.cpp](tests/flow/push-relabel.stress.cpp) |

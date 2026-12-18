@@ -172,11 +172,11 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P1 `push-relabel`: highest-label with gap heuristic. Refs: K
 - [x] P1 `hungarian`: assignment in O(n²m). Refs: K B S. LC: assignment
 - [x] P1 `general-matching`: Edmonds blossom, and the randomized (Tutte matrix) version. Refs: K B L S. LC: general_matching
-- [ ] P1 `flow-lower-bounds`: feasible circulation, max/min flow with lower bounds, also for min-cost flow. Refs: S
+- [x] P1 `flow-lower-bounds`: feasible circulation, max/min flow with lower bounds, also for min-cost flow. Refs: S
 - [x] P1 `global-min-cut`: Stoer–Wagner. Refs: K S
 - [x] P1 `gomory-hu`. Refs: K S
-- [ ] P1 `binary-optimization`: minimize submodular unary/pairwise/ternary terms by min cut. Refs: B L
-- [ ] P1 `max-closure`: maximum weight closure / project selection. Refs: S
+- [x] P1 `binary-optimization`: minimize submodular unary/pairwise/ternary terms by min cut. Refs: B L
+- [x] P1 `max-closure`: maximum weight closure / project selection. Refs: S
 - [ ] P2 `general-weighted-matching`. Refs: B L S. LC: general_weighted_matching
 - [ ] P2 `k-ary-optimization`: Monge pairwise terms over k labels. Refs: B L
 - [ ] P2 `min-cost-flow-negative-cycles`: cycle canceling / network simplex. Refs: S
