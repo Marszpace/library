@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-109 files, 109 tested.
+111 files, 111 tested.
 
 ## misc
 
@@ -24,7 +24,7 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | [cht-monotone](lib/ds/cht-monotone.h) | Monotone Convex Hull Trick | amortized O(1) per add, O(log n) per query, amortized O(1) per monotone query. | 🧪 | [cht-monotone.stress.cpp](tests/ds/cht-monotone.stress.cpp) |
 | [difference-array](lib/ds/difference-array.h) | Difference Arrays (1D and 2D) | add O(1); build O(n) / O(nm). | 🧪 | [difference-array.stress.cpp](tests/ds/difference-array.stress.cpp) |
 | [disjoint-sparse-table](lib/ds/disjoint-sparse-table.h) | Disjoint Sparse Table | build O(n log n) time and memory; query O(1). | ✅ | [disjoint-sparse-table.static_range_sum.lc.cpp](tests/ds/disjoint-sparse-table.static_range_sum.lc.cpp), [disjoint-sparse-table.stress.cpp](tests/ds/disjoint-sparse-table.stress.cpp) |
-| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp), [steiner-tree.stress.cpp](tests/graph/steiner-tree.stress.cpp), [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
+| [dsu](lib/ds/dsu.h) | Disjoint Set Union (Union-Find) | amortized O(alpha(n)) per operation; groups() O(n). | ✅ | [dsu.stress.cpp](tests/ds/dsu.stress.cpp), [dsu.unionfind.lc.cpp](tests/ds/dsu.unionfind.lc.cpp), [gomory-hu.stress.cpp](tests/flow/gomory-hu.stress.cpp), [steiner-tree.stress.cpp](tests/graph/steiner-tree.stress.cpp), [kruskal-reconstruction-tree.stress.cpp](tests/tree/kruskal-reconstruction-tree.stress.cpp) |
 | [dsu-rollback](lib/ds/dsu-rollback.h) | DSU with Rollback | find / unite / same O(log n); rollback O(1) per undone unite. | ✅ | [dsu-rollback.persistent_unionfind.lc.cpp](tests/ds/dsu-rollback.persistent_unionfind.lc.cpp), [dsu-rollback.stress.cpp](tests/ds/dsu-rollback.stress.cpp) |
 | [dynamic-connectivity](lib/ds/dynamic-connectivity.h) | Offline Dynamic Connectivity (segment tree over time) | O(T + k log T) applies and undoes for k operations; with the DSU, O(k log T log n) overall. | ✅ | [dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp](tests/ds/dynamic-connectivity.dynamic_graph_vertex_add_component_sum.lc.cpp), [dynamic-connectivity.stress.cpp](tests/ds/dynamic-connectivity.stress.cpp) |
 | [dynamic-segtree](lib/ds/dynamic-segtree.h) | Dynamic (Sparse) Segment Tree | O(log n) per operation; O(log n) new nodes per set. | ✅ | [dynamic-segtree.point_set_range_composite_large_array.lc.cpp](tests/ds/dynamic-segtree.point_set_range_composite_large_array.lc.cpp), [dynamic-segtree.stress.cpp](tests/ds/dynamic-segtree.stress.cpp) |
@@ -90,7 +90,9 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
 | [dinic](lib/flow/dinic.h) | Dinic's Max Flow | O(n^2 m) in general; O(m sqrt(n)) for unit-capacity bipartite matching. | ✅ | [dinic.bipartitematching.lc.cpp](tests/flow/dinic.bipartitematching.lc.cpp), [dinic.stress.cpp](tests/flow/dinic.stress.cpp), [push-relabel.stress.cpp](tests/flow/push-relabel.stress.cpp) |
+| [general-matching](lib/flow/general-matching.h) | Maximum Matching in a General Graph (Edmonds' Blossom, Tutte Matrix) | max_matching O(n^3) (n <= ~1000); tutte_matching_size O(n^3). | ✅ | [general-matching.general_matching.lc.cpp](tests/flow/general-matching.general_matching.lc.cpp), [general-matching.stress.cpp](tests/flow/general-matching.stress.cpp) |
 | [global-min-cut](lib/flow/global-min-cut.h) | Global Minimum Cut (Stoer-Wagner) | O(n^3). | 🧪 | [global-min-cut.stress.cpp](tests/flow/global-min-cut.stress.cpp) |
+| [gomory-hu](lib/flow/gomory-hu.h) | Gomory-Hu Tree (Gusfield) | n - 1 runs of Dinic on the whole graph: O(n * maxflow). | 🧪 | [gomory-hu.stress.cpp](tests/flow/gomory-hu.stress.cpp) |
 | [hopcroft-karp](lib/flow/hopcroft-karp.h) | Hopcroft-Karp Bipartite Matching | O(m sqrt(n)). | ✅ | [hopcroft-karp.bipartitematching.lc.cpp](tests/flow/hopcroft-karp.bipartitematching.lc.cpp), [hopcroft-karp.stress.cpp](tests/flow/hopcroft-karp.stress.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp), [min-vertex-cover.stress.cpp](tests/flow/min-vertex-cover.stress.cpp) |
 | [hungarian](lib/flow/hungarian.h) | Hungarian Algorithm (Assignment Problem) | O(n^2 m). | ✅ | [hungarian.assignment.lc.cpp](tests/flow/hungarian.assignment.lc.cpp), [hungarian.stress.cpp](tests/flow/hungarian.stress.cpp) |
 | [kuhn](lib/flow/kuhn.h) | Kuhn's Bipartite Matching | O(n m) worst case; max_matching repeats rounds without clearing marks in between, which is fast in practice. augment is O(n + m). | ✅ | [kuhn.bipartitematching.lc.cpp](tests/flow/kuhn.bipartitematching.lc.cpp), [kuhn.stress.cpp](tests/flow/kuhn.stress.cpp) |
