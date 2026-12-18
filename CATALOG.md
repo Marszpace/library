@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-121 files, 121 tested.
+127 files, 127 tested.
 
 ## misc
 
@@ -137,11 +137,17 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
 | [crt](lib/number-theory/crt.h) | Chinese Remainder Theorem (general moduli) | O(k log max m) for k congruences. | 🧪 | [crt.stress.cpp](tests/number-theory/crt.stress.cpp) |
+| [discrete-log](lib/number-theory/discrete-log.h) | Discrete Logarithm (Baby-Step Giant-Step) | O(sqrt(m) log m) time, O(sqrt m) memory. Practical for m up to ~1e12. | ✅ | [discrete-log.discrete_logarithm_mod.lc.cpp](tests/number-theory/discrete-log.discrete_logarithm_mod.lc.cpp), [discrete-log.stress.cpp](tests/number-theory/discrete-log.stress.cpp) |
+| [discrete-root](lib/number-theory/discrete-root.h) | Discrete k-th Root modulo a Prime | factoring p - 1 plus O(log^2 p) per prime of p - 1, plus O(s (sqrt q + log p) log p) for each q^s \|\| p - 1 that needs a log (q \| k for kth_root_mod). | ✅ | [discrete-root.kth_root_mod.lc.cpp](tests/number-theory/discrete-root.kth_root_mod.lc.cpp), [discrete-root.stress.cpp](tests/number-theory/discrete-root.stress.cpp) |
 | [extended-gcd](lib/number-theory/extended-gcd.h) | Extended Euclid, Modular Inverse, Linear Congruences | O(log min(\|a\|, \|b\|)). | 🧪 | [extended-gcd.stress.cpp](tests/number-theory/extended-gcd.stress.cpp) |
 | [floor-div](lib/number-theory/floor-div.h) | Floor / Ceil Division and Quotient Blocks | O(1) per division; quotient_blocks O(sqrt n) time and size. | ✅ | [floor-div.enumerate_quotients.lc.cpp](tests/number-theory/floor-div.enumerate_quotients.lc.cpp), [floor-div.stress.cpp](tests/number-theory/floor-div.stress.cpp) |
-| [miller-rabin](lib/number-theory/miller-rabin.h) | Miller-Rabin Primality Test | O(7 log n) modular multiplications. | ✅ | [miller-rabin.primality_test.lc.cpp](tests/number-theory/miller-rabin.primality_test.lc.cpp), [miller-rabin.stress.cpp](tests/number-theory/miller-rabin.stress.cpp) |
+| [miller-rabin](lib/number-theory/miller-rabin.h) | Miller-Rabin Primality Test | O(7 log n) modular multiplications. | ✅ | [miller-rabin.primality_test.lc.cpp](tests/number-theory/miller-rabin.primality_test.lc.cpp), [miller-rabin.stress.cpp](tests/number-theory/miller-rabin.stress.cpp), [mod-sqrt.stress.cpp](tests/number-theory/mod-sqrt.stress.cpp) |
 | [mod-mul-64](lib/number-theory/mod-mul-64.h) | 64-bit Modular Multiplication and Power | mod_mul O(1) (one 128-bit division); mod_pow O(log e). | 🧪 | [mod-mul-64.stress.cpp](tests/number-theory/mod-mul-64.stress.cpp) |
+| [mod-sqrt](lib/number-theory/mod-sqrt.h) | Modular Square Root (Tonelli-Shanks) | O(log^2 p) multiplications. | ✅ | [mod-sqrt.sqrt_mod.lc.cpp](tests/number-theory/mod-sqrt.sqrt_mod.lc.cpp), [mod-sqrt.stress.cpp](tests/number-theory/mod-sqrt.stress.cpp) |
+| [multiplicative-order](lib/number-theory/multiplicative-order.h) | Multiplicative Order | factoring m and phi(m) (Pollard rho) plus O(log^2 m) multiplications. | 🧪 | [multiplicative-order.stress.cpp](tests/number-theory/multiplicative-order.stress.cpp) |
 | [pollard-rho](lib/number-theory/pollard-rho.h) | Pollard's Rho Factorization | expected O(n^(1/4)) multiplications per prime factor; divisors adds O(d(n) log d(n)) (d(n) <= 103680 for n < 2^64). | ✅ | [pollard-rho.factorize.lc.cpp](tests/number-theory/pollard-rho.factorize.lc.cpp), [pollard-rho.stress.cpp](tests/number-theory/pollard-rho.stress.cpp) |
+| [power-tower](lib/number-theory/power-tower.h) | Power Tower modulo m (Generalized Euler) | O(k) plus O(log m) levels of phi, each factoring a number (Pollard rho). | ✅ | [power-tower.stress.cpp](tests/number-theory/power-tower.stress.cpp), [power-tower.tetration_mod.lc.cpp](tests/number-theory/power-tower.tetration_mod.lc.cpp) |
+| [primitive-root](lib/number-theory/primitive-root.h) | Primitive Root | factoring m and phi(m), then O(log^2 m) per candidate; the smallest primitive root is small in practice. | ✅ | [primitive-root.primitive_root.lc.cpp](tests/number-theory/primitive-root.primitive_root.lc.cpp), [primitive-root.stress.cpp](tests/number-theory/primitive-root.stress.cpp) |
 | [segmented-sieve](lib/number-theory/segmented-sieve.h) | Segmented Sieve | primes_up_to O(n log log n) time, O(sqrt n + block) memory plus the output. primes_in_range O((hi - lo) log log hi + sqrt hi) time, O(hi - lo + sqrt hi) memory. | ✅ | [segmented-sieve.enumerate_primes.lc.cpp](tests/number-theory/segmented-sieve.enumerate_primes.lc.cpp), [segmented-sieve.stress.cpp](tests/number-theory/segmented-sieve.stress.cpp) |
 | [sieve](lib/number-theory/sieve.h) | Linear Sieve | build O(n), 4 bytes per number; factorize O(log x); multiplicative O(n) time and 12n bytes of scratch. | 🧪 | [sieve.stress.cpp](tests/number-theory/sieve.stress.cpp) |
 

@@ -6,6 +6,7 @@
  *   factorize(360);              // {2, 2, 2, 3, 3, 5}: primes with multiplicity, sorted
  *   prime_factor_counts(360);    // {{2, 3}, {3, 2}, {5, 1}}
  *   divisors(12);                // {1, 2, 3, 4, 6, 12}, sorted
+ *   euler_phi(12);               // 4
  *   find_divisor(n);             // some d with 1 < d < n, for composite n
  * Complexity: expected O(n^(1/4)) multiplications per prime factor; divisors adds
  *   O(d(n) log d(n)) (d(n) <= 103680 for n < 2^64).
@@ -94,5 +95,11 @@ vector<ull> divisors(ull n) {
         }
     }
     sort(res.begin(), res.end());
+    return res;
+}
+
+ull euler_phi(ull n) {  // n >= 1
+    ull res = n;
+    for (auto [p, e] : prime_factor_counts(n)) res = res / p * (p - 1);
     return res;
 }
