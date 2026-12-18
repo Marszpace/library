@@ -313,13 +313,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `manacher`. Refs: K B L S. LC: enumerate_palindromes
 - [x] P0 `rolling-hash`: mod 2^61−1 with a random base, substring hash, LCP by binary search. Refs: K B S
 - [x] P0 `suffix-array`: SA + LCP (Kasai), LCP queries via sparse table. Refs: K B L S. LC: suffixarray, number_of_substrings, longest_common_substring
-- [ ] P1 `aho-corasick`: automaton with output links. Refs: K B S
-- [ ] P1 `suffix-automaton`: with occurrence counts and distinct substrings. Refs: D B L S
-- [ ] P1 `eertree`: palindromic tree. Refs: D S. LC: eertree
-- [ ] P1 `lyndon`: Duval factorization, minimal rotation. Refs: K. LC: lyndon_factorization
-- [ ] P1 `trie`. Refs: S
-- [ ] P1 `hash-segtree`: hashing under point updates, palindrome checks with reversal. Refs: S
-- [ ] P1 `wildcard-matching`: pattern matching with wildcards via FFT. Refs: S. LC: wildcard_pattern_matching
+- [x] P1 `aho-corasick`: automaton with output links. Refs: K B S
+- [x] P1 `suffix-automaton`: with occurrence counts and distinct substrings. Refs: D B L S
+- [x] P1 `eertree`: palindromic tree. Refs: D S. LC: eertree
+- [x] P1 `lyndon`: Duval factorization, minimal rotation. Refs: K. LC: lyndon_factorization
+- [x] P1 `trie`. Refs: S
+- [x] P1 `hash-segtree`: hashing under point updates, palindrome checks with reversal. Refs: S
+- [x] P1 `wildcard-matching`: pattern matching with wildcards via FFT. Refs: S. LC: wildcard_pattern_matching
 - [ ] P2 `hash-2d`. Refs: S
 - [ ] P2 `bitset-matching`: substring search with bitsets. Refs: S
 - [ ] P2 `bit-lcs`: O(nm/w) LCS. Refs: S

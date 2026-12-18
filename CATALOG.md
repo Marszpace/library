@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-114 files, 114 tested.
+121 files, 121 tested.
 
 ## misc
 
@@ -156,10 +156,17 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
+| [aho-corasick](lib/string/aho-corasick.h) | Aho-Corasick Automaton | build O(K * nodes); step O(1); count_occurrences O(\|text\| + nodes). | ✅ | [aho-corasick.aho_corasick.lc.cpp](tests/string/aho-corasick.aho_corasick.lc.cpp), [aho-corasick.stress.cpp](tests/string/aho-corasick.stress.cpp) |
+| [eertree](lib/string/eertree.h) | Eertree (Palindromic Tree) | O(n) amortized build (plus K ints per node); occurrences O(n). | ✅ | [eertree.eertree.lc.cpp](tests/string/eertree.eertree.lc.cpp), [eertree.stress.cpp](tests/string/eertree.stress.cpp) |
+| [hash-segtree](lib/string/hash-segtree.h) | Rolling Hash under Point Updates (Segment Tree) | O(n) build; O(log n) per operation. | 🧪 | [hash-segtree.stress.cpp](tests/string/hash-segtree.stress.cpp) |
+| [lyndon](lib/string/lyndon.h) | Lyndon Factorization and Minimal Rotation (Duval) | O(n) each. Works on string or vector<int>. | ✅ | [lyndon.lyndon_factorization.lc.cpp](tests/string/lyndon.lyndon_factorization.lc.cpp), [lyndon.stress.cpp](tests/string/lyndon.stress.cpp) |
 | [manacher](lib/string/manacher.h) | Manacher's Algorithm | O(n). | ✅ | [manacher.enumerate_palindromes.lc.cpp](tests/string/manacher.enumerate_palindromes.lc.cpp), [manacher.stress.cpp](tests/string/manacher.stress.cpp) |
 | [prefix-function](lib/string/prefix-function.h) | Prefix Function (KMP) | O(n) for prefix_function, O(\|text\| + \|pat\|) for kmp_search, O(n * sigma) for prefix_automaton. | 🧪 | [prefix-function.stress.cpp](tests/string/prefix-function.stress.cpp) |
 | [rolling-hash](lib/string/rolling-hash.h) | Rolling Hash (mod 2^61 - 1) | build O(n); get, concat O(1); lcp O(log n). | 🧪 | [rolling-hash.stress.cpp](tests/string/rolling-hash.stress.cpp) |
 | [suffix-array](lib/string/suffix-array.h) | Suffix Array with LCP | O(n log n) build; lcp_query O(1) after an O(n log n) first call. | ✅ | [suffix-array.longest_common_substring.lc.cpp](tests/string/suffix-array.longest_common_substring.lc.cpp), [suffix-array.number_of_substrings.lc.cpp](tests/string/suffix-array.number_of_substrings.lc.cpp), [suffix-array.stress.cpp](tests/string/suffix-array.stress.cpp), [suffix-array.suffixarray.lc.cpp](tests/string/suffix-array.suffixarray.lc.cpp) |
+| [suffix-automaton](lib/string/suffix-automaton.h) | Suffix Automaton | O(\|s\| K) build (at most 2\|s\| states), queries O(\|t\|). | ✅ | [suffix-automaton.number_of_substrings.lc.cpp](tests/string/suffix-automaton.number_of_substrings.lc.cpp), [suffix-automaton.stress.cpp](tests/string/suffix-automaton.stress.cpp) |
+| [trie](lib/string/trie.h) | Trie (Prefix Tree) | O(\|s\|) per operation; kth O(K \|answer\|). Memory: K ints per node. | 🧪 | [trie.stress.cpp](tests/string/trie.stress.cpp) |
+| [wildcard-matching](lib/string/wildcard-matching.h) | Pattern Matching with Wildcards (FFT) | O((n + m) log(n + m)), 3 convolutions. | ✅ | [wildcard-matching.stress.cpp](tests/string/wildcard-matching.stress.cpp), [wildcard-matching.wildcard_pattern_matching.lc.cpp](tests/string/wildcard-matching.wildcard_pattern_matching.lc.cpp) |
 | [z-function](lib/string/z-function.h) | Z-Function | O(n). | ✅ | [z-function.stress.cpp](tests/string/z-function.stress.cpp), [z-function.zalgorithm.lc.cpp](tests/string/z-function.zalgorithm.lc.cpp) |
 
 ## geometry
