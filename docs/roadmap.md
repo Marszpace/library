@@ -255,8 +255,8 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `floor-div`: correct floor/ceil division for negatives, and quotient-block enumeration of ⌊n/i⌋. Refs: D. LC: enumerate_quotients
 - [ ] P1 `lucas`: nCr mod a small prime; generalized nCr mod any m (exLucas). Refs: D S. LC: binomial_coefficient
 - [x] P1 `segmented-sieve`: primes in [L, R]; fast sieve up to about 1e9. Refs: K S. LC: enumerate_primes
-- [ ] P1 `floor-sum`: Σ⌊(a·i+b)/m⌋; generalized (Σ i^k ⌊…⌋^l) variant. Refs: K B L S. LC: sum_of_floor_of_linear
-- [ ] P1 `min-of-mod-linear`: min of (a·i+b) mod m, and the smallest x with l ≤ a·x mod p ≤ r. Refs: S. LC: min_of_mod_of_linear
+- [x] P1 `floor-sum`: Σ⌊(a·i+b)/m⌋; generalized (Σ i^k ⌊…⌋^l) variant. Refs: K B L S. LC: sum_of_floor_of_linear
+- [x] P1 `min-of-mod-linear`: min of (a·i+b) mod m, and the smallest x with l ≤ a·x mod p ≤ r. Refs: S. LC: min_of_mod_of_linear
 - [x] P1 `discrete-log`: BSGS, non-coprime cases included. Refs: K B S. LC: discrete_logarithm_mod
 - [x] P1 `mod-sqrt`: Tonelli–Shanks / Cipolla. Refs: K B S. LC: sqrt_mod
 - [x] P1 `primitive-root`. Refs: D B S. LC: primitive_root
@@ -266,12 +266,12 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P1 `min25-sieve`: prefix sums of multiplicative functions. Refs: B S. LC: sum_of_multiplicative_function
 - [ ] P1 `du-sieve`: Dirichlet hyperbola / Du's sieve for φ and μ prefix sums. Refs: D. LC: sum_of_totient_function
 - [ ] P1 `dirichlet`: Dirichlet convolution, Möbius inversion helpers. Refs: S
-- [ ] P1 `linear-diophantine`: two variables, all and non-negative solutions, counting in a box. Refs: S
-- [ ] P1 `continued-fractions`: convergents, best rational approximation. Refs: K S
-- [ ] P1 `stern-brocot`: tree navigation; fraction binary search. Refs: K S. LC: stern_brocot_tree
-- [ ] P1 `fibonacci`: fast doubling; Pisano period. Refs: S
+- [x] P1 `linear-diophantine`: two variables, all and non-negative solutions, counting in a box. Refs: S
+- [x] P1 `continued-fractions`: convergents, best rational approximation. Refs: K S
+- [x] P1 `stern-brocot`: tree navigation; fraction binary search. Refs: K S. LC: stern_brocot_tree
+- [x] P1 `fibonacci`: fast doubling; Pisano period. Refs: S
 - [x] P1 `power-tower`: a^b^c^… mod m (generalized Euler). Refs: S. LC: tetration_mod
-- [ ] P1 `kth-root-integer`: ⌊n^(1/k)⌋ exactly. Refs: +. LC: kth_root_integer
+- [x] P1 `kth-root-integer`: ⌊n^(1/k)⌋ exactly. Refs: +. LC: kth_root_integer
 - [ ] P2 `count-squarefree`. Refs: +. LC: counting_squarefrees
 - [ ] P2 `powerful-number-sieve`. Refs: S
 - [ ] P2 `divisor-sum-cbrt`: Σ d(i) in about O(n^(1/3)). Refs: S
