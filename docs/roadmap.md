@@ -290,13 +290,13 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 ## poly: convolution and power series
 - [x] P0 `ntt`: NTT convolution for NTT-friendly primes. Refs: K B L S. LC: convolution_mod
 - [x] P0 `convolution-any-mod`: 3-prime NTT + CRT (and the 2^64 variant). Refs: K S. LC: convolution_mod_1000000007, convolution_mod_2_64
-- [ ] P1 `fft`: complex FFT for doubles and integers, cyclic convolution. Refs: K B L S
+- [x] P1 `fft`: complex FFT for doubles and integers, cyclic convolution. Refs: K B L S
 - [ ] P1 `fps`: inv, log, exp, pow, sqrt, division/mod. Refs: D B L. LC: inv_of_formal_power_series, log_of_formal_power_series, exp_of_formal_power_series, pow_of_formal_power_series, sqrt_of_formal_power_series, division_of_polynomials
 - [ ] P1 `bostan-mori`: k-th coefficient of P/Q, linear recurrences. Refs: K D B S. LC: kth_term_of_linearly_recurrent_sequence, consecutive_terms_of_linear_recurrent_sequence
-- [ ] P1 `fwht`: xor, and, or transforms and convolution. Refs: K B L S. LC: bitwise_xor_convolution, bitwise_and_convolution
-- [ ] P1 `subset-convolution`: ranked zeta. Refs: D S. LC: subset_convolution
-- [ ] P1 `gcd-lcm-convolution`. Refs: B L. LC: gcd_convolution, lcm_convolution
-- [ ] P1 `min-plus-convolution`: convex+convex in O(n), convex+arbitrary via SMAWK. Refs: B L S. LC: min_plus_convolution_convex_convex, min_plus_convolution_convex_arbitrary
+- [x] P1 `fwht`: xor, and, or transforms and convolution. Refs: K B L S. LC: bitwise_xor_convolution, bitwise_and_convolution
+- [x] P1 `subset-convolution`: ranked zeta. Refs: D S. LC: subset_convolution
+- [x] P1 `gcd-lcm-convolution`. Refs: B L. LC: gcd_convolution, lcm_convolution
+- [x] P1 `min-plus-convolution`: convex+convex in O(n), convex+arbitrary by monotone minima (D&C, O(n log n)). Refs: B L S. LC: min_plus_convolution_convex_convex, min_plus_convolution_convex_arbitrary
 - [ ] P1 `multipoint-evaluation`: subproduct tree, evaluation, interpolation. Refs: K B. LC: multipoint_evaluation, polynomial_interpolation
 - [ ] P1 `taylor-shift`: P(x + c); shifting sampling points. Refs: B. LC: polynomial_taylor_shift, shift_of_sampling_points_of_polynomial
 - [ ] P1 `sum-of-powers`: Σ i^k for all k ≤ K (Faulhaber via FPS), Σ P(i) for a polynomial P, Σ r^i i^k. Refs: B S. LC: sum_of_exponential_times_polynomial, sum_of_exponential_times_polynomial_limit
@@ -373,7 +373,7 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P1 `knuth-opt`. Refs: K S
 - [ ] P1 `sos-dp`: subset/superset zeta and Möbius transforms. Refs: S
 - [ ] P1 `slope-trick`: helper struct with lazy shifts. Refs: +
-- [ ] P1 `monotone-minima`: monotone minima and SMAWK. Refs: +
+- [x] P1 `monotone-minima`: monotone minima and SMAWK. Refs: +
 - [ ] P1 `aliens-trick`: template plus a worked example in the header. Refs: +
 - [ ] P1 `knapsack`: bounded knapsack (monotone queue), subset sum with bitsets and in O(n√n), subset union of bitsets. Refs: K S
 - [ ] P1 `lis-kd`: longest chain under k-dimensional dominance. Refs: B
