@@ -221,7 +221,7 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P1 `det-arbitrary-mod`: determinant modulo any m (Euclid-style elimination). Refs: K S. LC: matrix_det_arbitrary_mod
 - [ ] P1 `xor-basis`: linear basis over GF(2): max xor, k-th xor, reduced form, weighted basis. Refs: D B S
 - [ ] P1 `berlekamp-massey`. Refs: K B S. LC: find_linear_recurrence
-- [ ] P1 `lagrange-interpolation`: values at 0..n−1 → value at x; general points; coefficient extraction; Newton (binomial) basis. Refs: D B L S. LC: polynomial_interpolation
+- [x] P1 `lagrange-interpolation`: values at 0..n−1 → value at x; general points; coefficient extraction; Newton (binomial) basis. Refs: D B L S. LC: polynomial_interpolation
 - [ ] P1 `matrix-tree-theorem`: spanning tree and arborescence counts. Refs: S. LC: counting_spanning_tree_undirected, counting_spanning_tree_directed
 - [ ] P1 `fraction`: exact rational with normalization and comparison. Refs: +
 - [ ] P1 `combinatorial-sequences`: Stirling (both kinds, row and column), Bell, partitions, derangements, q-binomials. Refs: S. LC: stirling_number_of_the_first_kind, stirling_number_of_the_second_kind, bell_number, partition_function, montmort_number_mod
@@ -291,15 +291,15 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `ntt`: NTT convolution for NTT-friendly primes. Refs: K B L S. LC: convolution_mod
 - [x] P0 `convolution-any-mod`: 3-prime NTT + CRT (and the 2^64 variant). Refs: K S. LC: convolution_mod_1000000007, convolution_mod_2_64
 - [x] P1 `fft`: complex FFT for doubles and integers, cyclic convolution. Refs: K B L S
-- [ ] P1 `fps`: inv, log, exp, pow, sqrt, division/mod. Refs: D B L. LC: inv_of_formal_power_series, log_of_formal_power_series, exp_of_formal_power_series, pow_of_formal_power_series, sqrt_of_formal_power_series, division_of_polynomials
-- [ ] P1 `bostan-mori`: k-th coefficient of P/Q, linear recurrences. Refs: K D B S. LC: kth_term_of_linearly_recurrent_sequence, consecutive_terms_of_linear_recurrent_sequence
+- [x] P1 `fps`: inv, log, exp, pow, sqrt, division/mod. Refs: D B L. LC: inv_of_formal_power_series, log_of_formal_power_series, exp_of_formal_power_series, pow_of_formal_power_series, sqrt_of_formal_power_series, division_of_polynomials
+- [x] P1 `bostan-mori`: k-th coefficient of P/Q, linear recurrences. Refs: K D B S. LC: kth_term_of_linearly_recurrent_sequence, consecutive_terms_of_linear_recurrent_sequence
 - [x] P1 `fwht`: xor, and, or transforms and convolution. Refs: K B L S. LC: bitwise_xor_convolution, bitwise_and_convolution
 - [x] P1 `subset-convolution`: ranked zeta. Refs: D S. LC: subset_convolution
 - [x] P1 `gcd-lcm-convolution`. Refs: B L. LC: gcd_convolution, lcm_convolution
 - [x] P1 `min-plus-convolution`: convex+convex in O(n), convex+arbitrary by monotone minima (D&C, O(n log n)). Refs: B L S. LC: min_plus_convolution_convex_convex, min_plus_convolution_convex_arbitrary
-- [ ] P1 `multipoint-evaluation`: subproduct tree, evaluation, interpolation. Refs: K B. LC: multipoint_evaluation, polynomial_interpolation
-- [ ] P1 `taylor-shift`: P(x + c); shifting sampling points. Refs: B. LC: polynomial_taylor_shift, shift_of_sampling_points_of_polynomial
-- [ ] P1 `sum-of-powers`: Σ i^k for all k ≤ K (Faulhaber via FPS), Σ P(i) for a polynomial P, Σ r^i i^k. Refs: B S. LC: sum_of_exponential_times_polynomial, sum_of_exponential_times_polynomial_limit
+- [x] P1 `multipoint-evaluation`: subproduct tree, evaluation, interpolation. Refs: K B. LC: multipoint_evaluation, polynomial_interpolation
+- [x] P1 `taylor-shift`: P(x + c); shifting sampling points. Refs: B. LC: polynomial_taylor_shift, shift_of_sampling_points_of_polynomial
+- [x] P1 `sum-of-powers`: Σ i^k for all k ≤ K (Faulhaber via FPS), Σ P(i) for a polynomial P, Σ r^i i^k. Refs: B S. LC: sum_of_exponential_times_polynomial, sum_of_exponential_times_polynomial_limit
 - [ ] P2 `relaxed-convolution`: online NTT (CDQ D&C). Refs: S
 - [ ] P2 `ntt-2d`, `fwht-base-k`: multidimensional NTT, ternary and base-k transforms. Refs: S
 - [ ] P2 `p-recursive`: linear recurrences with polynomial coefficients (n! mod p in O(√p log p)). Refs: S. LC: factorial
