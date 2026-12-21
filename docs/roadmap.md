@@ -214,18 +214,18 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `dynamic-modint`: runtime modulus (Barrett reduction). Refs: K B L
 - [x] P0 `combinatorics`: factorials, inverse factorials, nCr, nPr, multinomial, Catalan, inverse table. Refs: K D L S. LC: binomial_coefficient_prime_mod, factorial
 - [x] P0 `matrix`: struct with ×, power, identity; generic over the scalar. Refs: K L S. LC: matrix_product, pow_of_matrix
-- [ ] P1 `montgomery-modint`: fast 32/64-bit modint for an odd modulus. Refs: B L
-- [ ] P1 `gauss-mod`: solve, rank, inverse, determinant over a prime field. Refs: K D B S. LC: system_of_linear_equations, matrix_det, inverse_matrix, matrix_rank
-- [ ] P1 `gauss-double`: solve with partial pivoting, rank, inverse, determinant. Refs: K B S
-- [ ] P1 `gauss-mod2`: bitset elimination: solve, rank, inverse, determinant. Refs: K S. LC: system_of_linear_equations_mod_2, matrix_rank_mod_2, inverse_matrix_mod_2, matrix_det_mod_2, matrix_product_mod_2
-- [ ] P1 `det-arbitrary-mod`: determinant modulo any m (Euclid-style elimination). Refs: K S. LC: matrix_det_arbitrary_mod
-- [ ] P1 `xor-basis`: linear basis over GF(2): max xor, k-th xor, reduced form, weighted basis. Refs: D B S
-- [ ] P1 `berlekamp-massey`. Refs: K B S. LC: find_linear_recurrence
+- [x] P1 `montgomery-modint`: fast 32/64-bit modint for an odd modulus. Refs: B L
+- [x] P1 `gauss-mod`: solve, rank, inverse, determinant over a prime field. Refs: K D B S. LC: system_of_linear_equations, matrix_det, inverse_matrix, matrix_rank
+- [x] P1 `gauss-double`: solve with partial pivoting, rank, inverse, determinant. Refs: K B S
+- [x] P1 `gauss-mod2`: bitset elimination: solve, rank, inverse, determinant. Refs: K S. LC: system_of_linear_equations_mod_2, matrix_rank_mod_2, inverse_matrix_mod_2, matrix_det_mod_2, matrix_product_mod_2
+- [x] P1 `det-arbitrary-mod`: determinant modulo any m (Euclid-style elimination). Refs: K S. LC: matrix_det_arbitrary_mod
+- [x] P1 `xor-basis`: linear basis over GF(2): max xor, k-th xor, reduced form, weighted basis. Refs: D B S
+- [x] P1 `berlekamp-massey`. Refs: K B S. LC: find_linear_recurrence
 - [x] P1 `lagrange-interpolation`: values at 0..n−1 → value at x; general points; coefficient extraction; Newton (binomial) basis. Refs: D B L S. LC: polynomial_interpolation
-- [ ] P1 `matrix-tree-theorem`: spanning tree and arborescence counts. Refs: S. LC: counting_spanning_tree_undirected, counting_spanning_tree_directed
-- [ ] P1 `fraction`: exact rational with normalization and comparison. Refs: +
-- [ ] P1 `combinatorial-sequences`: Stirling (both kinds, row and column), Bell, partitions, derangements, q-binomials. Refs: S. LC: stirling_number_of_the_first_kind, stirling_number_of_the_second_kind, bell_number, partition_function, montmort_number_mod
-- [ ] P1 `characteristic-polynomial`: Hessenberg O(n³). Refs: S. LC: characteristic_polynomial
+- [x] P1 `matrix-tree-theorem`: spanning tree and arborescence counts. Refs: S. LC: counting_spanning_tree_undirected, counting_spanning_tree_directed
+- [x] P1 `fraction`: exact rational with normalization and comparison. Refs: +
+- [x] P1 `combinatorial-sequences`: Stirling (both kinds, row and column), Bell, Bernoulli, partitions, derangements, q-binomials (q-Lucas). Refs: S. LC: stirling_number_of_the_first_kind, stirling_number_of_the_second_kind, stirling_number_of_the_first_kind_fixed_k, stirling_number_of_the_second_kind_fixed_k, bell_number, bernoulli_number, partition_function, montmort_number_mod, q_binomial_coefficient_prime_mod
+- [x] P1 `characteristic-polynomial`: Hessenberg O(n³). Refs: S. LC: characteristic_polynomial
 - [ ] P2 `simplex`: LP (double). Refs: K B S
 - [ ] P2 `integration`: Simpson, adaptive Simpson, Romberg. Refs: K B S
 - [ ] P2 `polynomial-roots`: real roots of a polynomial; basic double polynomial ops. Refs: K
