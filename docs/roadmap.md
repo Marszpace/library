@@ -368,15 +368,15 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [ ] P2 `points-in-triangle`: count points in triangles. Refs: +. LC: count_points_in_triangle
 
 ## dp: techniques
-- [ ] P1 `lis`: O(n log n) with recovery. Refs: K. LC: longest_increasing_subsequence
-- [ ] P1 `divide-conquer-opt`. Refs: K S
-- [ ] P1 `knuth-opt`. Refs: K S
-- [ ] P1 `sos-dp`: subset/superset zeta and Möbius transforms. Refs: S
-- [ ] P1 `slope-trick`: helper struct with lazy shifts. Refs: +
+- [x] P1 `lis`: O(n log n) with recovery. Refs: K. LC: longest_increasing_subsequence
+- [x] P1 `divide-conquer-opt`: one layer, and min-cost partition into exactly t segments for all t ≤ k. Refs: K S
+- [x] P1 `knuth-opt`. Refs: K S
+- [x] P1 `sos-dp`: subset/superset zeta and Möbius transforms. Refs: S
+- [x] P1 `slope-trick`: helper struct with lazy shifts. Refs: +
 - [x] P1 `monotone-minima`: monotone minima and SMAWK. Refs: +
-- [ ] P1 `aliens-trick`: template plus a worked example in the header. Refs: +
-- [ ] P1 `knapsack`: bounded knapsack (monotone queue), subset sum with bitsets and in O(n√n), subset union of bitsets. Refs: K S
-- [ ] P1 `lis-kd`: longest chain under k-dimensional dominance. Refs: B
+- [x] P1 `aliens-trick`: template plus a worked example in the header. Refs: +
+- [x] P1 `knapsack`: bounded knapsack (monotone queue), subset sums (packed bitset after merging equal weights, O(cap√S/64)), 0/1 knapsack by value for a huge capacity. Refs: K S
+- [x] P1 `lis-kd`: longest chain under k-dimensional dominance (bitsets, any k) and the O(n log n) 2D case. Refs: B
 - [ ] P2 `larsch`: online 1D/1D concave DP. Refs: S
 - [ ] P2 `digit-dp`: template. Refs: S
 - [ ] P2 `convex-hull-dp`: DP over convex hulls (sorted-angle DP for polygons). Refs: S

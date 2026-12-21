@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-163 files, 163 tested.
+171 files, 171 tested.
 
 ## misc
 
@@ -222,4 +222,12 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
+| [aliens-trick](lib/dp/aliens-trick.h) | Aliens Trick (Lagrangian relaxation, "WQS binary search") | O(log(hi - lo)) calls to solve. | 🧪 | [aliens-trick.stress.cpp](tests/dp/aliens-trick.stress.cpp) |
+| [divide-conquer-opt](lib/dp/divide-conquer-opt.h) | Divide and Conquer DP Optimization | dc_opt_layer O(n log n) cost calls; min_partition_cost O(k n log n). | 🧪 | [divide-conquer-opt.stress.cpp](tests/dp/divide-conquer-opt.stress.cpp) |
+| [knapsack](lib/dp/knapsack.h) | Knapsack Variants | bounded O(n cap); subset_sums O(cap sqrt(S) / 64 + cap) with S = sum of weights; by_value O(n V). | 🧪 | [knapsack.stress.cpp](tests/dp/knapsack.stress.cpp) |
+| [knuth-opt](lib/dp/knuth-opt.h) | Knuth's DP Optimization (interval DP) | O(n^2) time and memory. | 🧪 | [knuth-opt.stress.cpp](tests/dp/knuth-opt.stress.cpp) |
+| [lis](lib/dp/lis.h) | Longest Increasing Subsequence | O(n log n). | ✅ | [lis.longest_increasing_subsequence.lc.cpp](tests/dp/lis.longest_increasing_subsequence.lc.cpp), [lis.stress.cpp](tests/dp/lis.stress.cpp) |
+| [lis-kd](lib/dp/lis-kd.h) | Longest Chain under k-Dimensional Dominance | chain_lengths_kd O((k + log n) n^2 / 64) time, n^2 / 8 bytes; longest_chain_2d O(n log n). | 🧪 | [lis-kd.stress.cpp](tests/dp/lis-kd.stress.cpp) |
 | [monotone-minima](lib/dp/monotone-minima.h) | Row Minima of Monotone Matrices (Divide and Conquer, SMAWK) | monotone_minima O((n + m) log n) calls of f; smawk O(n + m). | 🧪 | [monotone-minima.stress.cpp](tests/dp/monotone-minima.stress.cpp) |
+| [slope-trick](lib/dp/slope-trick.h) | Slope Trick | O(log n) per operation, eval O(n), merge O(\|smaller\| log n). | 🧪 | [slope-trick.stress.cpp](tests/dp/slope-trick.stress.cpp) |
+| [sos-dp](lib/dp/sos-dp.h) | Sum over Subsets (zeta / Mobius transforms) | O(k 2^k). | 🧪 | [sos-dp.stress.cpp](tests/dp/sos-dp.stress.cpp) |
