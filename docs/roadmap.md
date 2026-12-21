@@ -340,18 +340,18 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 ## geometry
 - [x] P0 `point`: templated 2D point (exact and floating), cross, dot, orientation, polar (angle) sort. Refs: K B S. LC: sort_points_by_argument
 - [x] P0 `convex-hull`: monotone chain. Refs: K B S. LC: static_convex_hull
-- [ ] P1 `lines-segments`: side-of, on-segment, distances, line and segment intersection, projection and reflection, linear transformation. Refs: K B S
-- [ ] P1 `polygon`: area, centroid, point in polygon, cut by a line. Refs: K B S
-- [ ] P1 `point-in-convex`: O(log n) inside test; line–hull intersection. Refs: K B
-- [ ] P1 `rotating-calipers`: diameter, width. Refs: K D B. LC: furthest_pair
-- [ ] P1 `closest-pair`. Refs: K B S. LC: closest_pair
-- [ ] P1 `half-plane-intersection`. Refs: D B S
-- [ ] P1 `circle`: circle–line and circle–circle intersection, tangents, circumcircle. Refs: K B S
-- [ ] P1 `min-enclosing-circle`. Refs: K B
-- [ ] P1 `minkowski-sum`. Refs: D
+- [x] P1 `lines-segments`: side-of, on-segment, distances, line and segment intersection, projection and reflection, linear transformation. Refs: K B S
+- [x] P1 `polygon`: area, centroid, point in polygon, cut by a line. Refs: K B S
+- [x] P1 `point-in-convex`: O(log n) inside test; line–hull intersection. Refs: K B
+- [x] P1 `rotating-calipers`: diameter (farthest pair), width. Refs: K D B. LC: furthest_pair
+- [x] P1 `closest-pair`. Refs: K B S. LC: closest_pair
+- [x] P1 `half-plane-intersection`. Refs: D B S
+- [x] P1 `circle`: circle–line and circle–circle intersection, tangents (from a point and common), circumcircle, lens area. Refs: K B S
+- [x] P1 `min-enclosing-circle`: exact predicates for integer points. Refs: K B
+- [x] P1 `minkowski-sum`. Refs: D
 - [x] P1 `manhattan-mst`. Refs: K D B S. LC: manhattanmst
-- [ ] P1 `rectangle-union`: area of a union of rectangles. Refs: D S. LC: area_of_union_of_rectangles
-- [ ] P1 `angle`: exact angle type for sweeps. Refs: K B
+- [x] P1 `rectangle-union`: area of a union of rectangles. Refs: D S. LC: area_of_union_of_rectangles
+- [x] P1 `angle`: exact angle type for sweeps. Refs: K B
 - [ ] P2 `circle-polygon-intersection`. Refs: K B
 - [ ] P2 `circle-union`: area of a union of circles. Refs: D
 - [ ] P2 `polygon-union`. Refs: K B

@@ -4,7 +4,7 @@
 
 Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ untested**.
 
-171 files, 171 tested.
+182 files, 182 tested.
 
 ## misc
 
@@ -214,9 +214,20 @@ Status: **✅ stress + LC**, **🧪 stress only**, **📘 LC only**, **⚠️ un
 
 | File | Title | Complexity | Status | Tests |
 |---|---|---|---|---|
-| [convex-hull](lib/geometry/convex-hull.h) | Convex Hull (Monotone Chain) | O(n log n). | ✅ | [convex-hull.static_convex_hull.lc.cpp](tests/geometry/convex-hull.static_convex_hull.lc.cpp), [convex-hull.stress.cpp](tests/geometry/convex-hull.stress.cpp) |
+| [angle](lib/geometry/angle.h) | Exact Angle | O(1) each. | 🧪 | [angle.stress.cpp](tests/geometry/angle.stress.cpp) |
+| [circle](lib/geometry/circle.h) | Circles | O(1) each. | 🧪 | [circle.stress.cpp](tests/geometry/circle.stress.cpp) |
+| [closest-pair](lib/geometry/closest-pair.h) | Closest Pair of Points | O(n log n). | ✅ | [closest-pair.closest_pair.lc.cpp](tests/geometry/closest-pair.closest_pair.lc.cpp), [closest-pair.stress.cpp](tests/geometry/closest-pair.stress.cpp) |
+| [convex-hull](lib/geometry/convex-hull.h) | Convex Hull (Monotone Chain) | O(n log n). | ✅ | [convex-hull.static_convex_hull.lc.cpp](tests/geometry/convex-hull.static_convex_hull.lc.cpp), [convex-hull.stress.cpp](tests/geometry/convex-hull.stress.cpp), [half-plane-intersection.stress.cpp](tests/geometry/half-plane-intersection.stress.cpp), [minkowski-sum.stress.cpp](tests/geometry/minkowski-sum.stress.cpp), [point-in-convex.stress.cpp](tests/geometry/point-in-convex.stress.cpp), [polygon.stress.cpp](tests/geometry/polygon.stress.cpp) |
+| [half-plane-intersection](lib/geometry/half-plane-intersection.h) | Half-Plane Intersection | O(n log n). | 🧪 | [half-plane-intersection.stress.cpp](tests/geometry/half-plane-intersection.stress.cpp) |
+| [lines-segments](lib/geometry/lines-segments.h) | Lines and Segments | O(1) each. | 🧪 | [lines-segments.stress.cpp](tests/geometry/lines-segments.stress.cpp) |
 | [manhattan-mst](lib/geometry/manhattan-mst.h) | Manhattan MST | O(n log n). | ✅ | [manhattan-mst.manhattanmst.lc.cpp](tests/geometry/manhattan-mst.manhattanmst.lc.cpp), [manhattan-mst.stress.cpp](tests/geometry/manhattan-mst.stress.cpp) |
+| [min-enclosing-circle](lib/geometry/min-enclosing-circle.h) | Minimum Enclosing Circle | expected O(n). | ✅ | [min-enclosing-circle.minimum_enclosing_circle.lc.cpp](tests/geometry/min-enclosing-circle.minimum_enclosing_circle.lc.cpp), [min-enclosing-circle.stress.cpp](tests/geometry/min-enclosing-circle.stress.cpp) |
+| [minkowski-sum](lib/geometry/minkowski-sum.h) | Minkowski Sum of Convex Polygons | O(\|P\| + \|Q\|). | 🧪 | [minkowski-sum.stress.cpp](tests/geometry/minkowski-sum.stress.cpp) |
 | [point](lib/geometry/point.h) | 2D Point / Vector | O(1) per operation. | ✅ | [point.sort_points_by_argument.lc.cpp](tests/geometry/point.sort_points_by_argument.lc.cpp), [point.stress.cpp](tests/geometry/point.stress.cpp) |
+| [point-in-convex](lib/geometry/point-in-convex.h) | Convex Polygon Queries in O(log n) | O(log n) each. | 🧪 | [point-in-convex.stress.cpp](tests/geometry/point-in-convex.stress.cpp) |
+| [polygon](lib/geometry/polygon.h) | Polygon Tools | O(n) each. | 🧪 | [polygon.stress.cpp](tests/geometry/polygon.stress.cpp) |
+| [rectangle-union](lib/geometry/rectangle-union.h) | Area of a Union of Rectangles | O(n log n). | ✅ | [rectangle-union.area_of_union_of_rectangles.lc.cpp](tests/geometry/rectangle-union.area_of_union_of_rectangles.lc.cpp), [rectangle-union.stress.cpp](tests/geometry/rectangle-union.stress.cpp) |
+| [rotating-calipers](lib/geometry/rotating-calipers.h) | Rotating Calipers (diameter, width) | O(n) on a hull; farthest_pair O(n log n). | ✅ | [rotating-calipers.furthest_pair.lc.cpp](tests/geometry/rotating-calipers.furthest_pair.lc.cpp), [rotating-calipers.stress.cpp](tests/geometry/rotating-calipers.stress.cpp) |
 
 ## dp
 
