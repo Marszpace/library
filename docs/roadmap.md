@@ -30,14 +30,14 @@ References are for algorithm ideas only: their code is rewritten to our conventi
 - [x] P0 `ternary-search`: integer unimodal search and golden-section search on reals. Refs: K
 - [x] P0 `coordinate-compression`: compress, rank lookup, recovery. Refs: —
 - [x] P0 `custom-hash`: splitmix64 hash for `unordered_map` / `gp_hash_table` (anti-hack). Refs: K B S. LC: associative_array
-- [ ] P1 `interval-map`: map of disjoint intervals → value, assign/split (ODT). Refs: K D S
-- [ ] P1 `interval-cover`: minimum intervals covering a range. Refs: K
-- [ ] P1 `bit-tricks`: subset/superset iteration, Gosper's next combination, Gray code. Refs: S
-- [ ] P1 `bigint`: signed big integers, + − × (via convolution) ÷ by small, compare, I/O. Refs: S. LC: addition_of_big_integers, multiplication_of_big_integers
-- [ ] P1 `permutation`: compose, inverse, power, cycles, rank/unrank (factoradic). Refs: K S
-- [ ] P1 `inversion-count`: merge-sort or BIT inversion count. Refs: S
-- [ ] P1 `parallel-binary-search`: offline template. Refs: S
-- [ ] P1 `subarray-aggregates`: the O(log) distinct values of OR/AND/gcd over subarrays ending at each r. Refs: S
+- [x] P1 `interval-map`: map of disjoint intervals → value, assign/split (ODT). Refs: K D S
+- [x] P1 `interval-cover`: minimum intervals covering a range. Refs: K
+- [x] P1 `bit-tricks`: subset/superset iteration, Gosper's next combination, Gray code. Refs: S
+- [x] P1 `bigint`: signed big integers, + − × (via convolution) ÷ by small, compare, I/O. Refs: S. LC: addition_of_big_integers, multiplication_of_big_integers
+- [x] P1 `permutation`: compose, inverse, power, cycles, parity, rank/unrank (factoradic; rank in any ring). Refs: K S
+- [x] P1 `inversion-count`: merge-sort or BIT inversion count. Refs: S
+- [x] P1 `parallel-binary-search`: offline template. Refs: S
+- [x] P1 `subarray-aggregates`: the O(log) distinct values of OR/AND/gcd over subarrays ending at each r. Refs: S
 - [ ] P2 `constant-intervals`: split a monotone function into constant runs. Refs: K
 - [ ] P2 `permutation-root`: k-th root of a permutation. Refs: S
 - [ ] P2 `xor-range-enumerate`: x with l ≤ x⊕p < r as O(log) aligned blocks. Refs: B L
